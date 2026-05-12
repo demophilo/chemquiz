@@ -1,0 +1,18 @@
+name = "ChemQuiz"
+uuid = "3da784aa-bf0f-4ae1-8060-d595ba254b22"
+version = "0.1.0"
+authors = ["Karl Linek <karl@linek.at>"]
+
+[deps]
+Genie = "c43c736e-a2d1-11e8-161f-af95117fbd1e"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+SQLite = "0aa819cd-b072-5ff4-a722-6bc24af294d9"
+StructTypes = "856f2bd8-1eba-4b0a-8007-ebc267875bd4"
+
+[compat]
+Genie = "5.35.14"
+HTTP = "1.11.0"
+JSON3 = "1.14.3"
+SQLite = "1.8.0"
+StructTypes = "1.11.0"
