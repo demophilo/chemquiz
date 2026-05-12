@@ -1,0 +1,4444 @@
+[
+  {
+    "number": 1,
+    "symbol": "H",
+    "names": {
+      "en": "Hydrogen",
+      "de": "Wasserstoff"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 1,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Wasserstoff ist mit ca. 70 % Anteil das häufigste Element des Universums.",
+        "Die natürlichen Isotope des Wasserstoffs sind die einzigen Isotope, die eigene Namen und eigene Symbole haben: H-2: Deuterium, D; H-3: Tritium, T.",
+        "Obwohl Wasserstoff ein Nichtmetall ist, vermutet man, dass Jupiter im Inneren aus metallischem Waserstoff besteht.",
+        "Deuterium ist einer von nur vier stabilen Kernen mit ungerader Protonen- und ungerader Neutronenzahl."
+      ],
+      "en": [
+        "Hydrogen is the most abundant element in the universe, making up about 70%.",
+        "The natural isotopes of hydrogen are the only isotopes that have their own names and symbols: H-2: deuterium, D; H-3: tritium, T.",
+        "Although hydrogen is a nonmetal, it is assumed that Jupiter consists of metallic hydrogen in its interior.",
+        "Deuterium is one of only four stable nuclei with an odd number of protons and an odd number of neutrons."
+      ]
+    },
+    "tom_lehrer_order": 5,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 1
+      },
+      "wide": {
+        "x": 1,
+        "y": 1
+      }
+    }
+  },
+  {
+    "number": 2,
+    "symbol": "He",
+    "names": {
+      "en": "Helium",
+      "de": "Helium"
+    },
+    "group": "18",
+    "block": "s",
+    "period": 1,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Helium ist mit 25 % Anteil das zweithäufigtse Element des Universums.",
+        "Helium hat den niedrigsten Schmelz- und Siedepunkt aller Elemente.",
+        "Es gibt flüssiges Helium und supraflüssiges Helium. Supraflüssig heißt, dass es weitestgehend von der Quantenmechanic bestimmt wird und Effekte zeigt, die der klassischen Mechanik widersprechen.",
+        "Es ist die einzige Substanz, die bei Normaldruck selbst am absoluten Nullpunkt (0 K bzw. −273, 15 °C) nicht fest wird. Erst bei einem Druck oberhalb des 25-facher Atmosphärendrucks geht Helium bei hinreichend tiefen Temperaturen in eine feste Phase über.",
+        "Helium ist die Substanz mit der größten bekannten chemischen Reaktionsträgheit. Auch unter Extrembedingungen konnten bis jetzt keine Verbindungen des Heliums nachgewiesen werden.",
+        "Helium kommt nur atomar vor.",
+        "Supraflüssiges Helium kriecht Wände hoch.",
+        "Supraflüssiges Helium-4 existiert nur unter 2,17 K. Für supraflüssiges Helium-3 muss man sogar unter 2,6 mK.",
+        "Moleküle die in suprafluidem He-4 gelöst sind, können frei rotieren, als ob sie sich im Vakuum befänden.",
+        "Sollte es gelingen Kernfusionsreaktoren zu entwickeln, könnte die Gewinnung von Helium-3 vom Mond wirtschaftlich interessant werden.",
+        "Erdgas mit einem Heliumanteil bis zu 7 % ist der größte und wirtschaftlich wichtigste Heliumlieferant.",
+        "He-3 und He-4 weisen aufgrund der unterschiedlichen Symmetrieeigenschaften (He-3-Atome sind Fermionen, He-4-Atome sind Bosonen) einige unterschiedliche physikalische Eigenschaften auf, die sich insbesondere bei tiefen Temperaturen zeigen. So trennen sich gleiche Anteile von flüssigem He-3 und He-4 unter 0,8 K aufgrund ihrer unterschiedlichen Quanteneigenschaften in zwei unmischbare Flüssigkeiten, ähnlich Öl und Wasser.",
+        "Bei Erreichen von nahezu 0 K und gleichzeitigem Zentrifugieren kann ein Zustand erreicht werden, den man suprafest nennt. Hierbei stoppt ein Teil des Feststoffes die eigene Rotation und durchdringt die restlichen Teile der Materie. Dazu gibt es noch keine bekannten Thesen oder Theorien.",
+        "He-3 ist das einzige stabile Isotop, das mehr Protonen als Neutronen hat."
+      ],
+      "en": [
+        "Helium is the second most abundant element in the universe, accounting for about 25 percent of its content.",
+        "Helium has the lowest melting and boiling point of all elements.",
+        "Helium exists in liquid form and as superfluid helium. Superfluidity means that it is largely governed by quantum mechanics and exhibits effects that contradict classical mechanics.",
+        "It is the only substance that does not solidify at normal pressure even at absolute zero (0 K or −273.15 °C). Only at pressures above about 25 times atmospheric pressure does helium enter a solid phase at sufficiently low temperatures.",
+        "Helium is the substance with the greatest known chemical inertness. Even under extreme conditions, no chemical compounds of helium have been confirmed so far.",
+        "Helium occurs only in atomic form.",
+        "Superfluid helium can creep up walls.",
+        "Superfluid helium-4 exists only below 2.17 K. Superfluid helium-3 requires temperatures below 2.6 mK.",
+        "Molecules dissolved in superfluid helium-4 can rotate freely as if they were in a vacuum.",
+        "If nuclear fusion reactors can be successfully developed, extracting helium-3 from the Moon could become economically viable.",
+        "Natural gas with a helium content of up to 7 percent is the largest and most economically important source of helium.",
+        "Due to their different symmetry properties (helium-3 atoms are fermions, helium-4 atoms are bosons), He-3 and He-4 exhibit several different physical properties, particularly at low temperatures. Below 0.8 K, equal amounts of liquid He-3 and He-4 separate into two immiscible liquids due to their different quantum properties, similar to oil and water.",
+        "At temperatures close to absolute zero combined with centrifugation, a state known as supersolidity can be achieved. In this state, part of the solid stops its own rotation and penetrates the remaining matter. There are currently no established theories explaining this phenomenon.",
+        "Helium-3 is the only stable isotope that has more protons than neutrons."
+      ]
+    },
+    "tom_lehrer_order": 51,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 1
+      },
+      "wide": {
+        "x": 32,
+        "y": 1
+      }
+    }
+  },
+  {
+    "number": 3,
+    "symbol": "Li",
+    "names": {
+      "en": "Lithium",
+      "de": "Lithium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Lithium ist das leichteste Metall und schwimmt sogar auf Benzin.",
+        "Viele gesättigte Lösungen von Lithiumsalzen haben einen besonders niedrigen Wasserdampfpartialdruck und werden deshalb in Klimakammern zum Einstellen und konstant halten der Luftfeuchte auf diesen niederen Niveaus eingesetzt.",
+        "Li-6 zeigt Suprafluidität, aber erst im nK-Bereich.",
+        "Li-6 ist nur eines von 4 stabilen Nukliden, die sowohl ungerade Protonenzahl als auch ungerade Neutronenzahl haben.",
+        "Lithium wird nicht, wie die meisten höheren Elemente, in der Sonne erzeugt."
+      ],
+      "en": [
+        "Lithium is the lightest metal and even floats on gasoline.",
+        "Many saturated solutions of lithium salts have a particularly low water vapor partial pressure and are therefore used in climate chambers to adjust and maintain air humidity at these low levels.",
+        "Lithium-6 exhibits superfluidity, but only in the nanokelvin range.",
+        "Lithium-6 is one of only four stable nuclides that have both an odd number of protons and an odd number of neutrons.",
+        "Lithium is not produced in the Sun, unlike most heavier elements."
+      ]
+    },
+    "tom_lehrer_order": 47,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 2
+      },
+      "wide": {
+        "x": 1,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 4,
+    "symbol": "Be",
+    "names": {
+      "en": "Beryllium",
+      "de": "Beryllium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Beryllium ist eines der giftigsten Elemente. Wegen der Giftigkeit wird es fast ausschließlich im Weltraum verwendet, weil bei dieser Anwendung der Gewichtsvorteil zählt.",
+        "Die Edelsteine Smaragd und Aquamarin sind Verbindungen des Berylliums.",
+        "Beryllium kann nicht durch Kernfusion in der Sonne entstehen, sondern nur durch kosmische Strahlung.",
+        "Im Altertum und Mittelalter dienten durchsichtige Beryllstücke vielfach als Zauberglas, weil es vergrößernd wirkt. Vom Wort Beryll leitet sich auch die Bezeichnung Brille ab, ursprünglich für ein Augenglas aus Beryll.",
+        "Die schönsten und wertvollsten beryllhaltigen Mineralien sind die Schmuck- und Edelsteine Aquamarin, Smaragd, Roter Beryll, Euklas, Gadolinit, Chrysoberyll, Phenakit und Alexandrit.",
+        "Beryllium ist ein Reinelement, das heißt, es gibt nur ein natürlich vorkommendes Isotop.",
+        "Beryllium wurde erstmals von Friedrich Wöhler synthetisiert. Ihm gelang auch die Harnstoffsynthese, welche wiederum die Theorie des Vitalismus zu Fall brachte. Diese Theorie besagte, dass zur Synthese biologischer Substanzen eine Lebenskraft, Vis Vitalis, erforderlich wäre.",
+        "Beryllium ist um ein Drittel leichter als Aluminium und hat aber eine Zugfestigkeit größer als Stahl.",
+        "Beryllium dient zur Herstellung von funkenfreien Werkzeugen, die in der Nähe von Sprengstoffen verwendet werden.",
+        "Beryllium dient zur Herstellung von nichtmagnetischen Werkzeugen, die zu Arbeiten an MRT-Geräte verwendet werden."
+      ],
+      "en": [
+        "Beryllium is one of the most toxic elements. Because of its toxicity, it is used almost exclusively in space applications, where its low weight is a decisive advantage.",
+        "The gemstones emerald and aquamarine are compounds of beryllium.",
+        "Beryllium cannot be formed by nuclear fusion in the Sun, but only through cosmic radiation.",
+        "In antiquity and the Middle Ages, transparent pieces of beryl were often used as so-called magic glass because of their magnifying effect.",
+        "The most beautiful and valuable beryllium-containing minerals include the gemstones aquamarine, emerald, red beryl, euclase, gadolinite, chrysoberyl, phenakite, and alexandrite.",
+        "Beryllium is a mononuclidic element, meaning that it has only one naturally occurring isotope.",
+        "Beryllium was first synthesized by Friedrich Wöhler. He also achieved the synthesis of urea, which in turn refuted the theory of vitalism. This theory claimed that a vital force, the vis vitalis, was required for the synthesis of biological substances.",
+        "Beryllium is about one third lighter than aluminum, yet has a tensile strength greater than that of steel.",
+        "Beryllium is used in the manufacture of spark-free tools that are employed near explosives.",
+        "Beryllium is used in the manufacture of non-magnetic tools that are used for work on MRI devices."
+      ]
+    },
+    "tom_lehrer_order": 48,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 2
+      },
+      "wide": {
+        "x": 2,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 5,
+    "symbol": "B",
+    "names": {
+      "en": "Boron",
+      "de": "Bor"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Bor wurde nicht in einer Sonne erzeugt wie die meisten höheren Elemente, sondern durch Spallation, also Kollision schwerer Atome durch kosmische Strahlung.",
+        "Die größten Boratminen befinden sich in der Türkei (ca. 72 % des weltweiten Vorkommens).",
+        "Die Umsetzung von B2H6 mit Sauerstoff zu B2O3 ist eine der stärksten exothermen Reaktionen, die bekannt sind.",
+        "Bor besitzt die höchste Zugfestigkeit aller bekannten Elemente sowie die zweithöchste Härte, nur übertroffen von der Kohlenstoffmodifikation Diamant.",
+        "Bor-10 ist eines von nur vier stabilen Nukliden mit ungerader Protonen- und ungerader Neutronenzahl.",
+        "Re2B, Rhemiumdiborid, "
+      ],
+      "en": [
+        "Boron was not produced in stars like most heavier elements, but through spallation, that is, collisions of heavy atoms caused by cosmic radiation.",
+        "The largest borate mines are located in Turkey, accounting for about 72 percent of the world's reserves.",
+        "The reaction of B2H6 with oxygen to form B2O3 is one of the strongest exothermic reactions known.",
+        "Boron has the highest tensile strength of all known elements and the second highest hardness, surpassed only by the carbon allotrope diamond.",
+        "Boron-10 is one of only four stable nuclides with an odd number of protons and an odd number of neutrons."
+      ]
+    },
+    "tom_lehrer_order": 37,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 2
+      },
+      "wide": {
+        "x": 27,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 6,
+    "symbol": "C",
+    "names": {
+      "en": "Carbon",
+      "de": "Kohlenstoff"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Über 95 % aller bekannten Verbindungen enthalten Kohlenstoff.",
+        "Kohlenstoff hat mit 3820 K den höchsten Schmelzpunkt aller Elemente.",
+        "C-12 ist der Bezugsstoff für die Atommasse.",
+        "C-13 kommt nur zu 1,1 % in der Natur vor, aber es ist für die Strukturaufklärung wichtiger als C-12.",
+        "Es gibt Planeten, auf denen es Diamanten regnet."
+      ],
+      "en": [
+        "More than 95 percent of all known chemical compounds contain carbon.",
+        "With a melting point of 3820 K, carbon has the highest melting point of all elements.",
+        "Carbon-12 is the reference standard for atomic mass.",
+        "Carbon-13 occurs naturally at only about 1.1 percent, but it is more important than carbon-12 for structural analysis.",
+        "There are planets on which it rains diamonds."
+      ]
+    },
+    "tom_lehrer_order": 97,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 2
+      },
+      "wide": {
+        "x": 28,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 7,
+    "symbol": "N",
+    "names": {
+      "en": "Nitrogen",
+      "de": "Stickstoff"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Der deutsche Chemiker Haber hat ermöglicht, Stickstoffdünger zu erzeugen. Das brachte billige und große Ernten. Im Ersten Weltkrieg erfand er Giftgase. Seine Frau, eine Pazifistin, konnte damit nicht leben und beging Suizid.",
+        "Stickstoff wird zur Füllung von Flugzeugreifen großer Flugzeuge verwendet. Der reine Stickstoff verhindert, dass Flugzeugreifen durch die große Hitzeentwicklung während Landung oder Start von innen in Brand geraten können.",
+        "Bei der Gewinnung von Stickstoff aus der Luft ist er oft noch durch Sauerstoff verunreinigt. Zur Entfernung des Restsauerstoffs kann man Reiskeimlinge benutzen."
+      ],
+      "en": [
+        "The German chemist Haber made it possible to produce nitrogen fertilizers, leading to inexpensive and abundant harvests. During the First World War, he developed poison gases. His wife, a pacifist, was unable to live with this and committed suicide.",
+        "Nitrogen is used to fill the tires of large aircraft. Pure nitrogen prevents aircraft tires from catching fire from the inside due to the intense heat generated during landing or takeoff.",
+        "When nitrogen is extracted from air, it is often still contaminated with oxygen. Rice seedlings can be used to remove the remaining oxygen."
+      ]
+    },
+    "tom_lehrer_order": 7,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 2
+      },
+      "wide": {
+        "x": 29,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 8,
+    "symbol": "O",
+    "names": {
+      "en": "Oxygen",
+      "de": "Sauerstoff"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Indem der französische Chemiker Lavoisier Wasserstoff und Sauerstoff miteinander reagieren ließ, stellte er Wasser her. Das war der Beweis, dass Wasser kein Element ist. Er hat damit der Alchemie ihre Grundlagen entzogen.",
+        "Sauerstoff ist paramagnetisch. Das heißt, er wird schwach von Magneten angezogen.",
+        "Anhand des Verhältnisses von O-16 zu O-18 in Eisbohrkernen kann man erkennen, ob es zuer Zeit des Schneefalls wärmer oder kälter war.",
+        "Sauerstoff hat einen diradikalen Charakter.",
+        "Für Sauerstoff kann keine Valenzstrichformel angegeben werden, die alle Eigenschaften hinreichend gut erklärt"
+      ],
+      "en": [
+        "By allowing hydrogen and oxygen to react with each other, the French chemist Lavoisier produced water. This proved that water is not an element and thereby undermined the foundations of alchemy.",
+        "The discovery of oxygen led to the refutation of the phlogiston theory.",
+        "John Dalton supported the atomic hypothesis using the principle of multiple proportions, which he derived from oxides.",
+        "Oxygen played a role both in the refutation of alchemy and the phlogiston theory and in the establishment of the atomic hypothesis.",
+        "Oxygen is paramagnetic, meaning that it is weakly attracted by magnets.",
+        "The ratio of O-16 to O-18 in ice cores can be used to determine whether temperatures were warmer or colder at the time the snow fell.",
+        "Oxygen has a biradical character.",
+        "There is no valence bond structure for oxygen that adequately explains all of its properties."
+      ]
+    },
+    "tom_lehrer_order": 6,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 2
+      },
+      "wide": {
+        "x": 30,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 9,
+    "symbol": "F",
+    "names": {
+      "en": "Fluorine",
+      "de": "Fluor"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Fluor ist das reaktivste Element.",
+        "Fluor ist ein Reinelement, das heißt, es gibt nur ein natürlich vorkommendes Isotop. Das wird ausgenutzt, um Uran anzureichern.",
+        "Bei dem Versuch, Fluor herzustellen, sind viele Chemiker gestorben, da Fluor und Fluorwasserstoff hochgiftig sind.",
+        "Obwohl Fluor das reaktivste Element ist, kommt es in der Natur ungebunden vor. Wenn CaF2 (Flussspat) zusammen mit Uran auftritt, bewirkt die Radioaktivität des Urans die Bildung von elementarem Fluor. Diese Art des Fluorit wird Stinkspat genannt."
+      ],
+      "en": [
+        "Fluorine is the most reactive element.",
+        "Fluorine is a mononuclidic element, meaning that it has only one naturally occurring isotope. This property is exploited in the enrichment of uranium.",
+        "Many chemists died while attempting to produce fluorine, as fluorine and hydrogen fluoride are extremely toxic.",
+        "Although fluorine is the most reactive element, it can occur in unbound form in nature. When CaF2 (fluorite) occurs together with uranium, the radioactivity of the uranium causes the formation of elemental fluorine. This type of fluorite is known as Stinkspat."
+      ]
+    },
+    "tom_lehrer_order": 56,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 2
+      },
+      "wide": {
+        "x": 31,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 10,
+    "symbol": "Ne",
+    "names": {
+      "en": "Neon",
+      "de": "Neon"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 2,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Bei Neon haben der Schmelzpunkt - 24,56 K - und der Siedepunkt - 27,15 K - den kleinsten Abstand aller Elemente zueinander - 2,59 °C",
+        "Weiße Neonröhren bestehen nicht aus Neon, sondern aus Argon mit Quecksilber. Neon leuchtet orangerot.",
+        "Weil Neon leichter als Luft ist, entweicht es daher in den Weltraum und kommt daher auf der Erde nur in Spuren vor. Kosmisch ist es jedoch das sechsthäufigste Element."
+      ],
+      "en": [
+        "In neon, the melting point at 24.56 K and the boiling point at 27.15 K have the smallest difference of all elements, amounting to 2.59 °C.",
+        "White neon tubes do not contain neon, but argon with mercury. Neon itself glows orange-red.",
+        "Because neon is lighter than air, it escapes into space and therefore occurs on Earth only in trace amounts. Cosmically, however, it is the sixth most abundant element."
+      ]
+    },
+    "tom_lehrer_order": 91,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 2
+      },
+      "wide": {
+        "x": 32,
+        "y": 2
+      }
+    }
+  },
+  {
+    "number": 11,
+    "symbol": "Na",
+    "names": {
+      "en": "Sodium",
+      "de": "Natrium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Die gelbe Farbe von Feuer wird von Natrium verursacht.",
+        "Natrium ist ein Reinelement, das heißt, es gibt nur ein natürlich vorkommendes Isotop.",
+        "Obwohl sich der englische Name - Sodium - vom deutschen Namen deutlich unterscheidet, wird bei der Synchronisation englischer Filme ins Deutsche, der englische Name fast immer beibehalten.",
+        "Eine Legierung mit Kalium (NaK) ist flüssig und wird in schnellen Brütern zum Kühlen eingesetzt. Wasserstoff würde die Neutronen abbremsen. Außerdem haben Metalle generell gute Wärmeleiteigenschaften.",
+        "Obwohl Natrium und Sauerstoff sehr reaktiv sind, reagieren sie selbst bei hohen Temperaturen nicht, wenn nicht wenigstens Spuren von Wasser zugegen sind."
+      ],
+      "en": [
+        "The yellow color of flames is caused by sodium.",
+        "Sodium is a mononuclidic element, meaning that it has only one naturally occurring isotope.",
+        "Although the English name, sodium, differs significantly from the German name, the English term is almost always retained when English films are dubbed into German.",
+        "An alloy with potassium (NaK) is liquid and is used as a coolant in fast breeder reactors. Hydrogen would slow down the neutrons. In addition, metals generally have good thermal conductivity.",
+        "Although sodium and oxygen are very reactive, they do not react even at high temperatures unless at least traces of water are present."
+      ]
+    },
+    "tom_lehrer_order": 102,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 3
+      },
+      "wide": {
+        "x": 1,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 12,
+    "symbol": "Mg",
+    "names": {
+      "en": "Magnesium",
+      "de": "Magnesium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Magnesium ist das Zentralatom des Chlorophylls. Ohne Magnesium würde es keinen Sauerstoff in der Luft geben.",
+        "Eigentlich ist Beryllium das leichteste Konstruktionsmetall, aber wegen dessen Giftigkeit ist es Magnesium.",
+        "Obwohl Magnesium das 8-häufigste Element der Erdkruste ist und die globalen Ressourcen praktisch unbegrenzt sind, ist es auf der Liste der kritischen Rohstoffe der EU, da es in Europa kaum abgebaut wird und die Versorgung stark von China abhängt.",
+        "Bei der Produktion von 1 kg Magnesium entstehen Treibhausgase mit einem CO₂-Äquivalent von etwa 31 kg (zum Vergleich: Für 1 kg Stahl entstehen zwischen 0,5 und 2 kg CO₂-Äquivalente)."
+      ],
+      "en": [
+        "Magnesium is the central atom of chlorophyll. Without magnesium, there would be no oxygen in the atmosphere.",
+        "Strictly speaking, beryllium is the lightest structural metal, but because of its toxicity, magnesium fulfills this role instead.",
+        "Although magnesium is the eighth most abundant element in the Earth's crust and global resources are virtually unlimited, it is listed as a critical raw material by the EU because it is hardly mined in Europe and supply depends heavily on China.",
+        "The production of 1 kg of magnesium generates greenhouse gas emissions with a CO2 equivalent of about 31 kg (by comparison, producing 1 kg of steel results in between 0.5 and 2 kg of CO2 equivalents)."
+      ]
+    },
+    "tom_lehrer_order": 61,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 3
+      },
+      "wide": {
+        "x": 2,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 13,
+    "symbol": "Al",
+    "names": {
+      "en": "Aluminium",
+      "de": "Aluminium"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Als das Washington Monument erbaut wurde, wollte man die Spitze aus einem Material fertigen, das teuer ist und ausdrückt, dass die USA ein moderner Staat sind. Sie besteht aus Aluminium.",
+        "Der erste heute noch bekannte Aluminiumgegenstand ist die Gürtelschnalle des chinesischen Generals Chou-Chou (265-316) um 300.",
+        "Kaiser Tiberius ließ einen Metallarbeiter hinrichten, der ein leichtes Metall, möglicherweise Aluminium, hergestellt hatte. Er befürchtete, dass das Währungsmetall Silber an Wert verlieren würde, was die Wirtschaft hätte zusammenbrechen lassen.",
+        "Aluminium war im 19. Jahrhundert teilweise teurer als Gold."
+      ],
+      "en": [
+        "When the Washington Monument was built, the intention was to make its tip from a material that was expensive and symbolized the United States as a modern nation. The tip is made of aluminum.",
+        "The earliest known aluminum artifact still in existence is the belt buckle of the Chinese general Chou-Chou (265–316), dating to around the year 300.",
+        "Emperor Tiberius had a metalworker executed who had produced a light metal, possibly aluminum. He feared that the monetary metal silver would lose value, which could have caused the economy to collapse.",
+        "In the 19th century, aluminum was at times more expensive than gold."
+      ]
+    },
+    "tom_lehrer_order": 3,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 3
+      },
+      "wide": {
+        "x": 27,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 14,
+    "symbol": "Si",
+    "names": {
+      "en": "Silicon",
+      "de": "Silicium"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Wenn Magma reich an Silicaten und damit reich an Silicium ist, ist es zähflüssig und neigt dazu, zu explodieren, wenn es zutage tritt.",
+        "Der englische Name Silicon wird oft falsch als Silikon übersetzt. Es ist ein typischer Fall für einen falschen Freund.",
+        "Früher besagte die Doppelbindungsregel, dass Elemente der 3. Periode keine Doppelbindungen eingehen könne. Mittlerweile gibt es einige Siliciumverbindungen mit Doppelbindungen, sodass diese Regel Geschichte ist.",
+        "Calciumsilicathydrate sind die tragenden Bindungsphasen des Betons. In der Antike nutzte ausschließlich die römische Baukultur einen hydraulisch erhärtenden, aluminiumsilicatbasierten Beton systematisch als tragenden Baustoff. Für dessen Herstellung waren die Römer auf reaktive Vulkanasche (Puzzolan) angewiesen. Erst im 19. Jahrhundert wurde mit dem Portlandzement ein industriell herstellbarer Zement entwickelt.",
+        "Silicium ist das zweithäufigste Element der Erdkruste nach Sauerstoff. 27,7 % der Erdkruste bestehen aus Silicium."
+      ],
+      "en": [
+        "When magma is rich in silicates and therefore rich in silicon, it is highly viscous and tends to explode when it reaches the surface.",
+        "The former double-bond rule stated that elements of the third period could not form double bonds. Today, several silicon compounds with double bonds are known, making this rule obsolete.",
+        "Calcium silicate hydrates are the main binding phases of concrete. In antiquity, only Roman construction systematically used a hydraulically hardening, aluminosilicate-based concrete as a structural building material. Its production required reactive volcanic ash (pozzolan). It was not until the 19th century that an industrially producible cement was developed with Portland cement.",
+        "Silicon is the second most abundant element in the Earth's crust after oxygen. About 27.7 percent of the Earth's crust consists of silicon."
+      ]
+    },
+    "tom_lehrer_order": 42,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 3
+      },
+      "wide": {
+        "x": 28,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 15,
+    "symbol": "P",
+    "names": {
+      "en": "Phosphorus",
+      "de": "Phosphor"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Phosphor wurde von Henning Brand entdeckt, indem er Urin zuerst eindampfte und den Rückstand unter Luftabschluss glühte. Weil das Produkt im Dunklen leuchtete, wurde es Phosphor genannt, was \"Lichtträger\" bedeutet.",
+        "Phosphor gilt als Nichtmetall, aber die stabilste Form, schwarzer Phosphor, zeigt Halbleitereigenschaften",
+        "Brennender weißer Phosphor lässt er sich nicht mehr löschen. Selbst durch Entfernen von Sauerstoff mittels Abdecken des Brandes hilft nicht, da selbst nach Stunden sich der Phosphor wieder entzündet, wenn Sauerstoff zu tritt.",
+        "Für Phosphor gibt es weniger Abbaugebiete als für Erdöl. Es kann nicht ersetzt werden. Es kann nicht recycelt werden. Es gibt keinen Phosphorkreislauf. Ohne Phosphor bricht die Landwirtschaft zusammen. Es ist kritischer als alle anderen Rohstoffe inklusive Erdöl."
+      ],
+      "en": [
+        "Phosphorus was discovered by Henning Brand by first evaporating urine and then heating the residue in the absence of air. Because the product glowed in the dark, it was named phosphorus, meaning \"light bearer.\"",
+        "Phosphorus is classified as a nonmetal, but its most stable form, black phosphorus, exhibits semiconducting properties.",
+        "Burning white phosphorus cannot be extinguished. Even removing oxygen by covering the fire does not help, as the phosphorus can reignite even hours later when oxygen becomes available.",
+        "There are fewer mining sites for phosphorus than for crude oil. It cannot be substituted. It cannot be recycled. There is no phosphorus cycle. Without phosphorus, agriculture would collapse. It is more critical than all other raw materials, including crude oil."
+      ]
+    },
+    "tom_lehrer_order": 54,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 3
+      },
+      "wide": {
+        "x": 29,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 16,
+    "symbol": "S",
+    "names": {
+      "en": "Sulfur",
+      "de": "Schwefel"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Von Schwefelsäure werden mehr Tonnen hergestellt als von irgendeiner anderen Chemikalie.",
+        "Die Stadt Yokkaichi in Japan erlangte in den 1960ern als Asthmacity traurige Berühmtheit. Das Asthma wurde vom Schwefeldioxid der Industrie verursacht. Erst als ein japanisches Gericht die Beweislastumkehr einführte und die Industrie für jede Tonne SO2 in den Emissionen bezahlen ließ, wurde die Luft besser, da die Industrie dadurch Geld einsparen konnte.",
+        "Früher wurde Schwefel hauptsächlich durch Abbau natürlicher Vorkommen gewonnen. Heutzutage kommt der Hauptanteil aus der Entschwefelung von Erdöl und Erdgas.",
+        "Bei Dauerwellen werden Disulfidbrücken zuerst gelöst und dann wieder neu geknüpft, um die Haare in ihrer gewünschten Form zu halten.",
+        "Weinfässer wurden früher mit Schwefel ausgebrannt, um Bakterien abzutöten und den Wein haltbarer zu machen.",
+        "Chloridionen lassen Eisen und Stahl rosten. Sulfationen lassen Kupfer rosten."
+      ],
+      "en": [
+        "More sulfuric acid is produced in terms of tonnage than any other chemical.",
+        "The city of Yokkaichi in Japan gained sad notoriety in the 1960s as \"Asthma City.\" The asthma was caused by sulfur dioxide emissions from industry. Only after a Japanese court introduced a reversal of the burden of proof and required industry to pay for every ton of SO2 emitted did air quality improve, as this created a financial incentive to reduce emissions.",
+        "In the past, sulfur was mainly obtained by mining natural deposits. Today, the majority comes from the desulfurization of crude oil and natural gas.",
+        "In permanent waving of hair, disulfide bonds are first broken and then reformed in order to keep the hair in its desired shape.",
+        "Wine barrels were formerly fumigated with sulfur to kill bacteria and make the wine more durable.",
+        "Chloride ions cause iron and steel to corrode. Sulfate ions cause copper to corrode."
+      ]
+    },
+    "tom_lehrer_order": 82,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 3
+      },
+      "wide": {
+        "x": 30,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 17,
+    "symbol": "Cl",
+    "names": {
+      "en": "Chlorine",
+      "de": "Chlor"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Als Chlorgas im Ersten Weltkrieg eingesetzt wurde, gab es noch keine Gasmasken. Den Soldaten wurde daher empfohlen, bei einem Giftgasangriff in die eigene Unterhose zu machen, und sie vor Mund und Nase zu pressen.",
+        "Salzsäure ist die wässrige Lösung des Chlorwasserstoffgases. Die maximale Konzentration der Salzsäure ist 37 %.",
+        "Bei Bränden entstehen aus 58 % des PVCs 100 %-Chlorwasserstoff. Dieser ist hochgiftig und korrosiv. Deshalb sind PVC-Kabel bei Bränden so gefährlich.",
+        "Chlor hat von allen Elementen eine Molmasse, die am weitesten von einer ganzen Zahl entfernt ist (35,45 u)."
+      ],
+      "en": [
+        "When chlorine gas was used during the First World War, gas masks did not yet exist. Soldiers were therefore advised, in the event of a gas attack, to urinate into their underwear and press it over their mouth and nose.",
+        "Hydrochloric acid is the aqueous solution of hydrogen chloride gas. The maximum concentration of hydrochloric acid is 37 percent.",
+        "In fires, 58 percent of PVC is converted into 100 percent hydrogen chloride. This substance is highly toxic and corrosive. For this reason, PVC cables are particularly dangerous in fires.",
+        "Chlorine has the atomic mass that deviates the most from a whole number among all elements (35.45 u)."
+      ]
+    },
+    "tom_lehrer_order": 96,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 3
+      },
+      "wide": {
+        "x": 31,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 18,
+    "symbol": "Ar",
+    "names": {
+      "en": "Argon",
+      "de": "Argon"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 3,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Argon ist damit das häufigste Edelgas auf der Erde, da Helium und Neon leichter als Luft sind, entweichen sie in den Weltraum.",
+        "Die Atmosphäre besteht zu ca. 1 % aus Argon. Es ist das dritthäufigste Gas in der trockenen Luft nach Stickstoff und Sauerstoff. Alle weiteren Gase sind nur in Spuren vorhanden.",
+        "Mit der Kalium-Argon-Methode und der Ar-39-Ar-40-Methode kann man das Alter von bis zu 4,6 Milliarden alten Gesteinen bestimmen. Kreationisten hassen Argon.",
+        "In Wasser ist Argon fast so gut löslich wie Sauerstoff.",
+        "Eine Besonderheit stellt die Atommasse des natürlich vorkommenden Argons dar. Sie ist mit 39,948 u größer als die mittlere Atommasse von Kalium mit 39,0983 u, dem nächsten Element im Periodensystem. Das gibt es nur dreimal bei den stabilen Elementen."
+      ],
+      "en": [
+        "Argon is therefore the most abundant noble gas on Earth, because helium and neon are lighter than air and escape into outer space.",
+        "The atmosphere consists of about 1 percent argon. It is the third most abundant gas in dry air after nitrogen and oxygen. All other gases are present only in trace amounts.",
+        "Using the potassium–argon method and the Ar-39–Ar-40 method, the age of rocks up to 4.6 billion years old can be determined. Creationists hate argon.",
+        "Argon is almost as soluble in water as oxygen.",
+        "A peculiarity of naturally occurring argon is its atomic mass. At 39.948 u, it is greater than the average atomic mass of potassium, the next element in the periodic table, which is 39.0983 u. This occurs only three times among the stable elements."
+      ]
+    },
+    "tom_lehrer_order": 89,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 3
+      },
+      "wide": {
+        "x": 32,
+        "y": 3
+      }
+    }
+  },
+  {
+    "number": 19,
+    "symbol": "K",
+    "names": {
+      "en": "Potassium",
+      "de": "Kalium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Das radioaktive K-40-Isotop ist primordial und trägt wesentlich zur natürlichen Radioaktivität bei. Rund 10 % der natürlichen Strahlenbelastung kommt von diesem Isotop.",
+        "Sowohl Natrium als auch Kalium wurden vom Briten Humphry Davy erstmals hergestellt. Er nannte sie Sodium und Potassium. Trotzdem haben sich die Namen Natrium und Kalium international durchgesetzt, wie man an den Symbolen sieht.",
+        "Die Flammenfärbung von Kalium ist violett. Wegen der Überlagerung mit dem gelben Natriumlicht kann es meistens nicht gesehen werden. Um es sichtbar zu machen, wird Cobaltglas verwendet, das das gelbe Licht herausfiltert.",
+        "Der Zerfall von K-40 zu Ar-40 ist eine wesentliche Quelle für Argon in der Erdatmosphäre. Ohne Kalium-40 gäbe es kaum Argon in der Luft."
+      ],
+      "en": [
+        "The radioactive isotope potassium-40 is primordial and contributes significantly to natural radioactivity. About 10 percent of natural radiation exposure comes from this isotope.",
+        "Both sodium and potassium were first isolated by the British chemist Humphry Davy. He named them sodium and potassium. Nevertheless, the names natrium and kalium have become internationally established, as can be seen from their symbols.",
+        "The flame coloration of potassium is violet. Due to overlap with the yellow light emitted by sodium, it usually cannot be observed. To make it visible, cobalt glass is used, which filters out the yellow light.",
+        "The decay of potassium-40 to argon-40 is a major source of argon in the Earth's atmosphere. Without potassium-40, there would be hardly any argon in the air."
+      ]
+    },
+    "tom_lehrer_order": 72,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 4
+      },
+      "wide": {
+        "x": 1,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 20,
+    "symbol": "Ca",
+    "names": {
+      "en": "Calcium",
+      "de": "Calcium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Die Wikinger haben möglicherweise das Calciummineral Calcit verwendet, um bei bewölktem Himmel und bei Nebel zu navigieren. Durch die doppelbrechende Eigenschaft kann man den Sonnenstand ermitteln, auch wenn die Sonne nicht sichtbar ist.",
+        "Calciumcarbid wurde lange Zeit in Grubenlampen verwendet. Mit Wasser entsteht Acetylen, welches mit einer sehr heißen Flamme brennt.",
+        "Der größte Teil der Wasserhärte wird durch Calcium verursacht.",
+        "Kalk ist eine Calciumverbindung, aber welche genau, hängt vom Adjektiv ab: kohlensaurer Kalk ist Calciumcarbonat, gelöschter Kalk ist Calciumhydroxid, gebrannter Kalk ist Calciumoxid."
+      ],
+      "en": [
+        "The Vikings may have used the calcium mineral calcite to navigate in cloudy weather and fog. Due to its birefringent properties, the position of the Sun can be determined even when it is not visible.",
+        "Calcium carbide was used for a long time in miners' lamps. When it reacts with water, acetylene is produced, which burns with a very hot flame.",
+        "Most of the hardness of water is caused by calcium.",
+        "Lime is a calcium compound, but which one exactly depends on the adjective: calcareous lime is calcium carbonate, slaked lime is calcium hydroxide, and quicklime is calcium oxide."
+      ]
+    },
+    "tom_lehrer_order": 79,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 4
+      },
+      "wide": {
+        "x": 2,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 21,
+    "symbol": "Sc",
+    "names": {
+      "en": "Scandium",
+      "de": "Scandium"
+    },
+    "group": "3",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Nur wenige Prozent Scandium verstärken Aluminiumverbindungen derart, dass die Legierung für Panzer verwendet werden kann.",
+        "Eine der Hauptanwendungen ist als Bestandteil von Hochleistungslampen, die in Film- und Fernsehstudios sowie Stadionbeleuchtung verwendet werden. Scandiumdampf erzeugt ein Licht, das dem natürlichen Tageslicht sehr ähnlich ist.",
+        "Scandium wurde 1869 von Mendelejew vorausgesagt. 1879 entdeckte Lars Frederik Nilson ein Oxid mit unbekannten Eigenschaften, woraufhin er ein neues Element, das er Scandium nannte, vermutete. Aber erst 1937 wurde es erstmals hergestellt.",
+        "Scandium ist ein Reinelement"
+      ],
+      "en": [
+        "Just a few percent of scandium strengthen aluminum alloys to such an extent that the alloy can be used for armored vehicles.",
+        "One of the main applications is as a component of high-performance lamps used in film and television studios as well as in stadium lighting. Scandium vapor produces a light that is very similar to natural daylight.",
+        "Scandium was predicted by Mendeleev in 1869. In 1879, Lars Frederik Nilson discovered an oxide with unknown properties, leading him to suspect a new element, which he named scandium. However, it was not until 1937 that scandium was first produced.",
+        "Scandium is a mononuclidic element."
+      ]
+    },
+    "tom_lehrer_order": 63,
+    "positions": {
+      "standard": {
+        "x": 3,
+        "y": 4
+      },
+      "wide": {
+        "x": 17,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 22,
+    "symbol": "Ti",
+    "names": {
+      "en": "Titanium",
+      "de": "Titan"
+    },
+    "group": "4",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Titan ist das schwerste Leichtmetall. Es hat eine Dichte von 4,6 kg/dm³. Die Grenze für Leichtmetalle wurde auf 5 kg/dm³ festgelegt.",
+        "Auf vielen Wissenschaftsseiten selbst von namhaften Tageszeitungen wird immer wieder Titanium als deutscher Name angegeben.",
+        "Titandioxid ist ein besonders brillantes Weißpigment und ist in vielen Produkten des täglichen Lebens enthalten. In Lebensmitteln hat es die Nummer E 171.",
+        "Titan kann wie Aluminium eloxiert werden und so verschiedene Farben annehmen.",
+        "Die Außenverkleidung des Guggenheimmuseums in Bilbao besteht aus Titanplatten. Mit der Zeit verdickt sich die schützende Oxidschicht und ändert damit seine Farbe.",
+        "Die Nickel-Titan-Legierung Nitinol ist der älteste Vertreter der Formgedächtnislegierungen."
+      ],
+      "en": [
+        "Titanium is the heaviest of the light metals. It has a density of 4.6 kg/dm³. The upper limit for light metals is defined as 5 kg/dm³.",
+        "Titanium dioxide is an especially brilliant white pigment and is found in many everyday products. In food, it is designated as E 171.",
+        "Titanium can be anodized like aluminum and can thereby assume different colors.",
+        "The exterior cladding of the Guggenheim Museum in Bilbao consists of titanium plates. Over time, the protective oxide layer thickens and thus changes its color.",
+        "The nickel–titanium alloy Nitinol is the oldest representative of shape-memory alloys."
+      ]
+    },
+    "tom_lehrer_order": 76,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 4
+      },
+      "wide": {
+        "x": 18,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 23,
+    "symbol": "V",
+    "names": {
+      "en": "Vanadium",
+      "de": "Vanadium"
+    },
+    "group": "5",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "In Seescheiden ist die Vanadiumkonzentration 10-Mio-mal höher als im umgebenden Meer. Die prosthetische Gruppe in den Sauerstofftransportmolekülen von Seescheiden weist Vanadium als Zentralatom auf.",
+        "Vanadiumverbindungen zeigen eine große und schöne Farbenvielfalt, was einzigartig unter den Elementen ist.",
+        "Vanadium ist nach Freyja, der nordischen Göttin der Schönheit, die in der altisländischen Überlieferung den Beinamen Vanadis hat, benannt."
+      ],
+      "en": [
+        "In sea squirts, the concentration of vanadium is ten million times higher than in the surrounding seawater. The prosthetic group in the oxygen transport molecules of sea squirts contains vanadium as the central atom.",
+        "Vanadium compounds exhibit a wide and striking variety of colors, which is unique among the elements.",
+        "Vanadium is named after Freyja, the Norse goddess of beauty, who bears the epithet Vanadis in Old Norse tradition."
+      ]
+    },
+    "tom_lehrer_order": 20,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 4
+      },
+      "wide": {
+        "x": 19,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 24,
+    "symbol": "Cr",
+    "names": {
+      "en": "Chromium",
+      "de": "Chrom"
+    },
+    "group": "6",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Chrom(VI)-Verbindungen sind hochgiftig und kanzerogen. Eines der Schüßlersalze - Kalium bichromicum D12 - ist eine solche Verbindung. Es ist ein Skandal, dass es noch immer als Medizin verkauft wird.",
+        "Der Film Erin Brockovich handelt von einer realen Vergiftung des Grundwassers mittels Chrom(VI)."
+      ],
+      "en": [
+        "Chromium(VI) compounds are highly toxic and carcinogenic. One of the Schuessler salts, potassium bichromicum D12, is such a compound. It is a scandal that it is still sold as a medicine.",
+        "The film Erin Brockovich is based on a real case of groundwater contamination with chromium(VI)."
+      ]
+    },
+    "tom_lehrer_order": 80,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 4
+      },
+      "wide": {
+        "x": 20,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 25,
+    "symbol": "Mn",
+    "names": {
+      "en": "Manganese",
+      "de": "Mangan"
+    },
+    "group": "7",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Im Pazifik und im Indik liegen so viele Manganknollen, dass man schon überlegte, ob sie abbauwürdig wären.",
+        "Mangan kommt hauptsächlich in den Oxidationsstufen +2, +4 und +7 vor. Es existieren aber alle Oxidationsstufen von -3 bis +7, wodurch das Mangan das Element mit den meisten verschiedenen Oxidationsstufen ist.",
+        "Mangan zählt zu den Reinelementen, obwohl das radioaktive Mn-53 mit einer Halbwertszeit von 3,7 Millionen Jahren in Spuren neben dem stabilen Mn-55 vorkommt.",
+        "Braunstein wurde von Plinius wegen der Ähnlichkeit zum Magneteisen (oder magnes masculini sexus) als magnes feminei sexus (da Braunstein nicht magnetisch ist) bezeichnet, was im Mittelalter zu manganesia wurde."
+      ],
+      "en": [
+        "There are so many manganese nodules in the Pacific and Indian Oceans that their economic viability for mining has already been considered.",
+        "Manganese occurs mainly in the oxidation states +2, +4, and +7. However, all oxidation states from −3 to +7 exist, making manganese the element with the greatest number of different oxidation states.",
+        "Manganese is considered a mononuclidic element, although the radioactive isotope Mn-53, with a half-life of 3.7 million years, occurs in trace amounts alongside the stable Mn-55.",
+        "Because of its similarity to magnetite (also called magnes masculini sexus), pyrolusite was referred to by Pliny as magnes feminei sexus (since pyrolusite is not magnetic), which evolved into the term manganesia in the Middle Ages."
+      ]
+    },
+    "tom_lehrer_order": 58,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 4
+      },
+      "wide": {
+        "x": 21,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 26,
+    "symbol": "Fe",
+    "names": {
+      "en": "Iron",
+      "de": "Eisen"
+    },
+    "group": "8",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Siderit ist eines der Eisenerze. Das größte Sideritvorkommen weltweit ist der sterische Erzberg.",
+        "Ein großer Teil des Eisenkerns der Erde stammt wahrscheinlich vom Planeten Theia. Dieser Planet kollidierte vor 4,5 Milliarden Jahren mit der Erde. Aus dem Gestein, das aus der Erde herausgeschlagen wurde, bildete sich der Mond.",
+        "Fe-56 weist einen der größten Massendefekte und damit eine der höchsten Bindungsenergien pro Nukleon aller Atomkerne auf. Deshalb wird es als Endstufe bei der Energieerzeugung durch Kernfusion in den Sternen betrachtet.",
+        "Das Atomium, das Wahrzeichen Brüssels, stellt einen Ausschnitt aus einem Eisen-Kristallgitter dar.",
+        "Ohne den Eisenkern der Erde gäbe es kein Leben auf der Erde, da dessen Magnetfeld die schädliche kosmische Strahlung ablenkt.",
+        "Der Kern der Erde besteht aus einem äußeren flüssigen und einem inneren festen Eisenkern. Nur der äußere Kern ist für das Erdmagnetfeld verantwortlich.",
+        "Von Eisen wird jährlich ca. 10-mal mehr produziert, als von allen anderen Metallen zusammen."
+      ],
+      "en": [
+        "Siderite is one of the iron ores. The largest siderite deposit in the world is the Styrian Erzberg.",
+        "A large part of the Earth's iron core probably originates from the planet Theia. This planet collided with Earth about 4.5 billion years ago. The material ejected from Earth formed the Moon.",
+        "Iron-56 has one of the largest mass defects and thus one of the highest binding energies per nucleon of all atomic nuclei. For this reason, it is considered the end point of energy production by nuclear fusion in stars.",
+        "The Atomium, the landmark of Brussels, represents a section of an iron crystal lattice.",
+        "Without the Earth's iron core, there would be no life on Earth, as its magnetic field deflects harmful cosmic radiation.",
+        "The Earth's core consists of an outer liquid and an inner solid iron core. Only the outer core is responsible for generating the Earth's magnetic field.",
+        "About ten times more iron is produced annually than all other metals combined."
+      ]
+    },
+    "tom_lehrer_order": 13,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 4
+      },
+      "wide": {
+        "x": 22,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 27,
+    "symbol": "Co",
+    "names": {
+      "en": "Cobalt",
+      "de": "Cobalt"
+    },
+    "group": "9",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Eine Besonderheit stellt die Atommasse des natürlich vorkommenden Cobalts dar. Sie ist mit 58,93 u größer als die mittlere Atommasse von Nickel mit 58,69 u, dem nächsten Element im Periodensystem.",
+        "Cobalterze wurden im Mittelalter häufig für wertvolle Silber- und Kupfererze gehalten. Da sie sich aber nicht verarbeiten ließen und wegen des Arsengehaltes beim Erhitzen schlechte Gerüche abgaben, wurden sie als verhext angesehen. Angeblich hätten Kobolde das kostbare Silber aufgefressen und an seiner Stelle wertlose silberfarbene Erze ausgeschieden."
+      ],
+      "en": [
+        "A peculiarity of naturally occurring cobalt is its atomic mass. At 58.93 u, it is greater than the average atomic mass of nickel, the next element in the periodic table, which is 58.69 u.",
+        "Cobalt ores were often mistaken for valuable silver and copper ores in the Middle Ages. However, since they could not be processed and emitted foul odors when heated due to their arsenic content, they were considered bewitched. Allegedly, goblins had eaten the precious silver and excreted worthless silver-colored ores in its place."
+      ]
+    },
+    "tom_lehrer_order": 98,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 4
+      },
+      "wide": {
+        "x": 23,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 28,
+    "symbol": "Ni",
+    "names": {
+      "en": "Nickel",
+      "de": "Nickel"
+    },
+    "group": "10",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "So wie bei Cobalterzen dachten früher die Menschen über Nickelerze. Da diese Erze nicht aufbereitet werden konnten, mussten sie Berggeistern (Nickeln) verwünscht haben.",
+        "Nickel lässt sich mit Dimethylglyoxim aus einer ammonikalischen Lösung fällen. Da diese Reaktion nicht nur quantitativ, sondern auch spezifisch ist, gilt das als bester nasschemischer Nachweis aller Elemente.",
+        "Die US-5-Cent-Münze wird Nickel genannt, weil sie nach dem amerikanischen Bürgerkrieg aus diesem Metall gemacht wurde. Während des Krieges horteten die Leute wegen der unsicheren Zukunft Münzgeld, weil dieses ihren Wert in sich trug. Um dem zu begegnen und überhaupt wieder Geld auf den Straßen zu haben, wurde die 5-Cent-Münze aus dem damals wertlosen Nickel gemacht. Heute kostet die Produktion eines Nickel 8 Cent"
+      ],
+      "en": [
+        "Historically, nickel ores were regarded in much the same way as cobalt ores. Since these ores could not be processed, they were believed to have been bewitched by so-called mountain spirits (from the German term 'Nickeln').",
+        "Nickel can be precipitated from an ammoniacal solution using dimethylglyoxime. Because this reaction is both quantitative and highly specific, it is considered one of the most reliable classical wet-chemical methods for the detection of elements.",
+        "The U.S. five-cent coin is called a 'nickel' because it was made from this metal after the American Civil War. During the war, people hoarded coinage due to economic uncertainty, as it retained intrinsic value. To counteract this and restore currency circulation, the five-cent coin was produced from nickel, which was relatively inexpensive at the time. Today, the production cost of a nickel is approximately eight cents."
+      ]
+    },
+    "tom_lehrer_order": 9,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 4
+      },
+      "wide": {
+        "x": 24,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 29,
+    "symbol": "Cu",
+    "names": {
+      "en": "Copper",
+      "de": "Kupfer"
+    },
+    "group": "11",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Die ersten Spiegel wurden aus Kupfer hergestellt. Sie waren poliert und hatten eine glänzende Oberfläche.",
+        "Eisen wird durch Chlorid besonders stark korrodiert. Was für Eisen das Chloridion ist, ist für Kupfer das Sulfation.",
+        "Aus der Bronzezeit gibt es mehr Artefakte als aus der Eisenzeit, weil Bronze weniger korrodiert.",
+        "Der Werkstoff Berylliumkupfer ist in vielen Bereichen besser als Stahl. Er leitet den Strom besser, ist elastischer, ist korrosionsbeständig und schlägt keine Funken.",
+        "Die Bingham Kennecott Copper Mine in Utah brüstet sich damit, eine größere Menge Material bewegt zu haben, als es beim Bau der Chinesischen Mauer getan wurde."
+      ],
+      "en": [
+        "Early mirrors were made of copper. They were polished and had a reflective, lustrous surface.",
+        "Iron is particularly susceptible to corrosion by chloride ions. What the chloride ion is to iron, the sulfate ion is to copper.",
+        "More artifacts have survived from the Bronze Age than from the Iron Age because bronze is less prone to corrosion.",
+        "The material beryllium copper outperforms steel in many applications. It has higher electrical conductivity, greater elasticity, is more corrosion-resistant, and does not produce sparks upon impact.",
+        "The Bingham Kennecott Copper Mine in Utah claims to have moved a greater volume of material than was displaced during the construction of the Great Wall of China."
+      ]
+    },
+    "tom_lehrer_order": 99,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 4
+      },
+      "wide": {
+        "x": 25,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 30,
+    "symbol": "Zn",
+    "names": {
+      "en": "Zinc",
+      "de": "Zink"
+    },
+    "group": "12",
+    "block": "d",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Die erste brauchbare kontinuierliche Stromquelle war die Voltasche Säule, bestehend aus den Elementen Zink und Kupfer. Da sie Elektrotechnik ermöglichte, war sie eine der wichtigsten Erfindungen der Menschheit.",
+        "Der Name Zink kommt von Zinke, Zind 'Zahn, Zacke', da Zink zackenförmig erstarrt.",
+        "Bereits im Altertum war Zink als Legierungsbestandteil von Messing in Gebrauch. Als eigenständiges Metall wurde es jedoch erst im 14. Jahrhundert in Indien entdeckt."
+      ],
+      "en": [
+        "The first practical continuous source of electric current was the Voltaic pile, consisting of zinc and copper. As it enabled electrical engineering, it is considered one of the most important inventions in human history.",
+        "The name zinc derives from the German words 'Zinke' or 'Zind' ('tooth', 'prong'), referring to the jagged form in which zinc solidifies.",
+        "Zinc was already used in antiquity as an alloying component of brass. However, it was not identified as a distinct metal until the 14th century in India."
+      ]
+    },
+    "tom_lehrer_order": 94,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 4
+      },
+      "wide": {
+        "x": 26,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 31,
+    "symbol": "Ga",
+    "names": {
+      "en": "Gallium",
+      "de": "Gallium"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Gallium ist offiziell nach dem lateinischen Namen für Frankreich, Gallia, benannt worden. Gallus war aber auch der Hahn auf Lateinisch, sodass der Hahn zum Nationalsymbol für die Gallier und später für Frankreich wurde. Der Entdecker hieß Lecoq, was auf Französisch der Hahn heißt. Somit ist Gallium inoffiziell das erste Element, das nach einer Person benannt wurde, und sein Entdecker hat dies auch zu Lebzeiten erfahren. Nur zwei weitere Menschen erlebten später diese Ehre.",
+        "Gallium wird als Füllung in Hochtemperaturthermometern verwendet",
+        "Mithilfe von Gallium wurden Neutrinos nachgewiesen"
+      ],
+      "en": [
+        "Gallium was officially named after Gallia, the Latin name for France. However, gallus is also the Latin word for 'rooster', which became a national symbol of the Gauls and later of France. The discoverer, Lecoq, bears a name that means 'the rooster' in French. Thus, gallium is unofficially the first element named after a person, and its discoverer witnessed this distinction during his lifetime. Only two other individuals later experienced this honor.",
+        "Gallium is used as a filling material in high-temperature thermometers.",
+        "Gallium played a key role in the detection of neutrinos."
+      ]
+    },
+    "tom_lehrer_order": 28,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 4
+      },
+      "wide": {
+        "x": 27,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 32,
+    "symbol": "Ge",
+    "names": {
+      "en": "Germanium",
+      "de": "Germanium"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Mendelejew hat 1871 drei Elemente mit speziellen Eigenschaften vorhergesagt. 1886 entdeckte Clemens Winkler das erste dieser Elemente und nannte es Germanium.",
+        "Als Halbleiter war es das führende Material in der Elektronik, bis es von Silicium verdrängt wurde."
+      ],
+      "en": [
+        "Dmitri Mendeleev predicted three elements with specific properties in 1871. In 1886, Clemens Winkler discovered the first of these elements and named it germanium.",
+        "As a semiconductor, it was the leading material in electronics until it was replaced by silicon."
+      ]
+    },
+    "tom_lehrer_order": 12,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 4
+      },
+      "wide": {
+        "x": 28,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 33,
+    "symbol": "As",
+    "names": {
+      "en": "Arsenic",
+      "de": "Arsen"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Napoleon ist wahrscheinlich durch Arsenvergiftung gestorben. Die Tapeten in seinem Exil auf St. Helena waren mit dem arsenhaltigen Pariser Grün gestrichen. Die Symptome seiner Krankheit passen zu einer chronischen Arsenvergiftung.",
+        "In den 1950er Jahren, auf dem Höhepunkt des Kalten Krieges, erkrankte die US-amerikanische Botschafterin, Clare Booth Luce, in Rom. Man kam darauf, dass sie an einer chronischen Arsenvergiftung litt. Die Erkenntnis, dass die Krankheit auf Tapeten, die durch Schimmelpilzbefall gasförmige, giftige Arsenverbindungen freisetzten, und nicht auf gegnerische Geheimagenten zurückgeführt werden konnte, trug nicht nur zur Genesung der Botschafterin, sondern auch zum Erhalt des Friedens bei."
+      ],
+      "en": [
+        "Napoleon likely died of arsenic poisoning. The wallpaper in his exile residence on Saint Helena was colored with arsenic-containing Paris Green. The symptoms of his illness are consistent with chronic arsenic poisoning.",
+        "In the 1950s, at the height of the Cold War, the U.S. ambassador Clare Boothe Luce fell ill in Rome. It was determined that she was suffering from chronic arsenic poisoning. The realization that her illness was caused not by hostile agents but by wallpaper that, due to mold infestation, released volatile toxic arsenic compounds contributed not only to her recovery but also to the preservation of peace."
+      ]
+    },
+    "tom_lehrer_order": 2,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 4
+      },
+      "wide": {
+        "x": 29,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 34,
+    "symbol": "Se",
+    "names": {
+      "en": "Selenium",
+      "de": "Selen"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Das seltenste der stabilen Isotope Se-74 hat eine gewisse Bedeutung als Spekulationsobjekt bei Betrügereien erlangt. Es wird immer wieder zu sehr hohen Preisen auf dem Markt angeboten. Außer einigen sehr spezialisierten Anwendungen in der Forschung, wo es zu Markierungszwecken dient, ist für dieses Material jedoch keine besondere technische Verwendung bekannt. Labore kaufen nur bei Erzeugern direkt, sodass Se-74 für Privatpersonen wertlos ist, selbst wenn die angebotene Ware echt wäre, was höchst zweifelhaft ist.",
+        "Selen ist essenziell für alle Lebewesen. Es ist jedoch auch hochgiftig. Daher ist eine Überdosierung von Selen gefährlich, und es gibt eine schmale Grenze zwischen der notwendigen und der toxischen Dosis. Eine Paranuss enthält beispielsweise etwa 68 µg Selen, was bereits über der empfohlenen Tagesdosis von 55 µg liegt."
+      ],
+      "en": [
+        "The rarest stable isotope, Se-74, has gained some notoriety as an object of speculative fraud. It is repeatedly offered on the market at very high prices. Apart from a few highly specialized applications in research, where it is used as a tracer, no particular technical use for this material is known. Laboratories purchase such materials directly from producers, rendering Se-74 effectively worthless to private individuals, even if the offered material were genuine—which is highly doubtful.",
+        "Selenium is essential for all living organisms, but it is also highly toxic. Consequently, excessive intake poses a risk, and the margin between the required and toxic dose is relatively narrow. For example, a Brazil nut contains approximately 68 µg of selenium, which already exceeds the recommended daily intake of about 55 µg."
+      ]
+    },
+    "tom_lehrer_order": 4,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 4
+      },
+      "wide": {
+        "x": 30,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 35,
+    "symbol": "Br",
+    "names": {
+      "en": "Bromine",
+      "de": "Brom"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Um 1950 entdeckte Boris Pawlowitsch Beloussow die Belousov-Zhabotinsky-Reaktion eher zufällig. Er konnte bei der Oxidation von Zitronensäure mit schwefelsaurer Bromatlösung und Cer-Ionen als Katalysator einen periodisch auftretenden Wechsel der Farbe der Lösung zwischen Gelb und farblos beobachten. Damals glaubte man, dass solche Reaktionen nicht existieren und Beloussow einen Fehler gemacht hätte.",
+        "Brom ist neben Quecksilber das einzige Element, das bei Raumtemperatur flüssig ist.",
+        "Brom ist nach seinem Geruch benannt. Es stammt aus dem Griechischen und bedeutet \"stinkend\".",
+        "Brom hat 2 Isotope, die stabil sind. Das häufigere ist Brom-79, das andere Brom-81. Die Häufigkeit von Brom-81 ist 49,3 %, die von Brom-79 50,7 %. Bei keinem anderen Element ist das häufigere Isotop so knapp in der Mehrheit."
+      ],
+      "en": [
+        "Around 1950, Boris Pavlovich Belousov discovered the Belousov–Zhabotinsky reaction rather serendipitously. During the oxidation of citric acid with an acidic bromate solution in the presence of cerium ions as a catalyst, he observed a periodic change in the color of the solution between yellow and colorless. At the time, such reactions were thought not to exist, and Belousov’s results were dismissed as erroneous.",
+        "Bromine is, alongside mercury, the only element that is liquid at room temperature.",
+        "Bromine is named after its odor; the name derives from the Greek word meaning 'stench'.",
+        "Bromine has two stable isotopes: the more abundant bromine-79 and bromine-81. The natural abundance of bromine-81 is 49.3%, while that of bromine-79 is 50.7%. No other element has its most abundant isotope with such a small majority."
+      ]
+    },
+    "tom_lehrer_order": 46,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 4
+      },
+      "wide": {
+        "x": 31,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 36,
+    "symbol": "Kr",
+    "names": {
+      "en": "Krypton",
+      "de": "Krypton"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 4,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Mit dem stark elektronegativen Fluor konnte ein instabiles Kryptondifluorid KrF2 gebildet werden. Es ist nur bei tiefen Temperaturen stabil. Weil es das einzige Fluorid überhaupt ist, dass endotherm hergestellt wird, ist es ein stärkeren Fuorierungsmittel als Fluor selbst.",
+        "Das Radioaktive Isotop Kr-78 hat eine Halbwertszeit von 2,0•10^21 Jahren und zerfällt durch Doppelten Elektroneneinfang.",
+        "Ein Kernkraftwerk produziert jedes Jahr Kr-85 mit etwa 1,1•10^13 Becquerel. Da Krypton chemisch nicht gebunden werden kann, reichert sich das Radionuklid in der Atmosphäre an."
+      ],
+      "en": [
+        "With highly electronegative fluorine, the unstable compound krypton difluoride (KrF₂) can be formed. It is stable only at low temperatures. Because it is one of the few fluorides formed endothermically, it is an even stronger fluorinating agent than elemental fluorine.",
+        "The radioactive isotope Kr-78 has a half-life of approximately 2.0 × 10²¹ years and decays via double electron capture.",
+        "A nuclear power plant produces about 1.1 × 10¹³ becquerels of Kr-85 per year. Since krypton does not readily form stable chemical compounds under environmental conditions, this radionuclide accumulates in the atmosphere."
+      ]
+    },
+    "tom_lehrer_order": 90,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 4
+      },
+      "wide": {
+        "x": 32,
+        "y": 4
+      }
+    }
+  },
+  {
+    "number": 37,
+    "symbol": "Rb",
+    "names": {
+      "en": "Rubidium",
+      "de": "Rubidium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Atomuhren mit Rubidium sind ungenauer als Caesiumuhren, aber 120000-fach genauer als Quarzuhren, welche eine Sekunde pro Monat abweichen können. Aber da Rubidiumuhren wesentlich kompakter als Caesiumuhren hergestellt werden können, werden sie bevorzugt in Satelliten eingesetzt.",
+        "Obwohl es von Rubidium nur ein stabiles Isotop gibt, ist es kein Reinelement. 27,8 % des Rubidiums auf der Erde bestehen aus dem Isotop Rb-87, welches eine Halbwertszeit von 48,8 Milliarden Jahren hat."
+      ],
+      "en": [
+        "Atomic clocks based on rubidium are less accurate than cesium clocks, but about 120,000 times more precise than quartz clocks, which can deviate by about one second per month. However, since rubidium clocks can be made much more compact than cesium clocks, they are preferred for use in satellites.",
+        "Although rubidium has only one stable isotope, it is not a monoisotopic element. About 27.8% of naturally occurring rubidium consists of the isotope Rb-87, which has a half-life of 48.8 billion years."
+      ]
+    },
+    "tom_lehrer_order": 36,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 5
+      },
+      "wide": {
+        "x": 1,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 38,
+    "symbol": "Sr",
+    "names": {
+      "en": "Strontium",
+      "de": "Strontium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Das Rot von Signalfeuern wird durch Strontiumverbindungen erzeugt. Es ist auch in Feuerwerkskörpern enthalten, um rote Farben zu erzeugen.",
+        "Strontium-90 ist ein radioaktives Isotop, das bei Atombombenversuchen in die Umwelt gelangt ist. Es wird in den Knochen eingelagert und kann zu Knochenkrebs führen. Es ist immer noch nachweisbar."
+      ],
+      "en": [
+        "The red color of signal flares is produced by strontium compounds. They are also used in fireworks to generate red coloration.",
+        "Strontium-90 is a radioactive isotope that was released into the environment during nuclear weapons testing. It accumulates in bones and can lead to bone cancer. It is still detectable today."
+      ]
+    },
+    "tom_lehrer_order": 41,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 5
+      },
+      "wide": {
+        "x": 2,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 39,
+    "symbol": "Y",
+    "names": {
+      "en": "Yttrium",
+      "de": "Yttrium"
+    },
+    "group": "3",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Yttrium ist das leichteste von vier Metallen, das nach der Mine Ytterby in Schweden benannt wurde, in deren Erzen es entdeckt wurde.",
+        "Yttrium hat einen niedrigen Einfangquerschnitt für Neutronen, deshalb wird es in der Reaktortechnik als Material für Rohre und Behälter verwendet.",
+        "Yttrium ist ein Reinelement",
+        "Yttrium ist ein wichtiger Bestandteil von Phosphoren in Bildschirmen und Leuchtstoffröhren."
+      ],
+      "en": [
+        "Yttrium is the lightest of four metals named after the mine at Ytterby in Sweden, in whose ores they were discovered.",
+        "Yttrium has a low neutron capture cross section and is therefore used in nuclear engineering as a material for pipes and containers.",
+        "Yttrium is a monoisotopic element.",
+        "Yttrium is an important component of phosphors in displays and fluorescent lamps."
+      ]
+    },
+    "tom_lehrer_order": 33,
+    "positions": {
+      "standard": {
+        "x": 3,
+        "y": 5
+      },
+      "wide": {
+        "x": 17,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 40,
+    "symbol": "Zr",
+    "names": {
+      "en": "Zirconium",
+      "de": "Zirconium"
+    },
+    "group": "4",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Obwohl Zirconium schon 1824 metallisch hergestellt wurde, konnte die korrekte Atommasse erst 1924 bestimmt werden, da nicht bekannt war, dass Zirconium stets geringe Mengen Hafnium enthält.",
+        "Das wichtige zirconiumhaltige Mineral Zirkon (Zr[SiO4]) ist als Schmuckstein bereits seit der Antike bekannt.",
+        "Zirkon ist – aufgrund seines hohen Schmelzpunktes von 2550 °C, seiner großen Härte und geringen Reaktivität – das älteste auf der Erde auffindbare Mineral und kann aufgrund eingelagerter Uran- und Thoriumisotope für radiometrische Altersbestimmungen verwendet werden.",
+        "Zirconium und Hafnium sind wegen der Lanthanidenkontraktion Zwillingselemente. D.h. sie sind auf einfache chemische Art nicht zu trennen. Es braucht spezielle Verfahren, um die beiden Elemente zu trennen.",
+        "Die größten Unterschiede zwischen Zirconium und dem Zwillingselement Hafnium sind die Dichte und der Neutronen einfangsquerschnitt.",
+        "Wegen des geringen Neutroneneinfangsquerschnitts wird Zirconium in Kernreaktoren als Hüllmaterial verwendet."
+      ],
+      "en": [
+        "Although zirconium was first prepared in metallic form as early as 1824, its correct atomic mass could not be determined until 1924, as it was not known that zirconium always contains small amounts of hafnium.",
+        "The important zirconium-containing mineral zircon (Zr[SiO₄]) has been known as a gemstone since antiquity.",
+        "Zircon, due to its high melting point of 2550 °C, great hardness, and low reactivity, is the oldest mineral found on Earth and can be used for radiometric age determination because it incorporates uranium and thorium isotopes.",
+        "Zirconium and hafnium are twin elements due to the lanthanide contraction, meaning they cannot be easily separated by simple chemical methods and require specialized processes for separation.",
+        "The main differences between zirconium and its twin element hafnium are their density and neutron capture cross section.",
+        "Because of its low neutron capture cross section, zirconium is used as a cladding material in nuclear reactors."
+      ]
+    },
+    "tom_lehrer_order": 18,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 5
+      },
+      "wide": {
+        "x": 18,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 41,
+    "symbol": "Nb",
+    "names": {
+      "en": "Niobium",
+      "de": "Niob"
+    },
+    "group": "5",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Niob und Tantal sind Zwillingselemente und kommen nur vergesellschaftet gemeinsam vor - nie isoliert.",
+        "Niob ist ein Reinelement.",
+        "Niob ist ein wichtiger Bestandteil von Supraleitern. Von den Elementen hat es die höchste Sprungtemperatur.",
+        "Niob ist ein wichtiger Bestandteil von Legierungen, die in der Luft- und Raumfahrt verwendet werden.",
+        "Niob ist ein wichtiger Bestandteil von Stählen, die in der Erdölindustrie verwendet werden.",
+        "Obwohl die Isotopenverhältnisse auf der Erde und auf dem Mond bei allen anderen Elementen gleich sind, unterscheiden sie sich bei Niob und Tantal, was insofern eigenartig ist, als die beiden Metalle schwer zu trennen sind. Dieser Fakt stützt die Kollisionshypothese, die besagt, dass der marsgroße Planet Theia mit der Erde kollidierte und aus den herausgeschlagenen Trümmern der Mond entstanden ist.",
+        "Nur die Münze Österreich AG prägt Münzen aus Niob, die eine Oxidschicht haben, die das Licht in verschiedenen Farben bricht. Die farbigen Münzen haben bei Sammlern Kultstatus."
+      ],
+      "en": [
+        "Niobium and tantalum are twin elements and always occur together in nature, never in isolation.",
+        "Niobium is a mononuclidic element.",
+        "Niobium is an important component of superconductors and has the highest critical temperature among the elements.",
+        "Niobium is an important component of alloys used in the aerospace industry.",
+        "Niobium is an important component of steels used in the petroleum industry.",
+        "Although isotopic ratios on Earth and the Moon are identical for most elements, they differ for niobium and tantalum. This is particularly noteworthy because the two elements are difficult to separate chemically. This observation supports the giant impact hypothesis, which proposes that a Mars-sized body (Theia) collided with the Earth and that the Moon formed from the resulting debris.",
+        "Only the Austrian Mint produces coins made of niobium that feature an oxide layer which causes light to interfere and display different colors. These colored coins have achieved cult status among collectors."
+      ]
+    },
+    "tom_lehrer_order": 39,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 5
+      },
+      "wide": {
+        "x": 19,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 42,
+    "symbol": "Mo",
+    "names": {
+      "en": "Molybdenum",
+      "de": "Molybdän"
+    },
+    "group": "6",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Molybdän wird in Panzerstahl verwendet.",
+        "Ohne Molybdän sind Böden unfruchtbar.",
+        "Molybdän ist das einzige Element, das fachsprachlich mit einem Umlaut geschrieben wird."
+      ],
+      "en": [
+        "Molybdenum is used in armor steel.",
+        "Soils are infertile without molybdenum."
+      ]
+    },
+    "tom_lehrer_order": 60,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 5
+      },
+      "wide": {
+        "x": 20,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 43,
+    "symbol": "Tc",
+    "names": {
+      "en": "Technetium",
+      "de": "Technetium"
+    },
+    "group": "7",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Es ist das leichteste Element ohne stabiles Isotop.",
+        "Als Technetium zum ersten Mal nachgewiesen wurde, konnten die Ergebnisse nicht reproduziert werden. Erst in den 1990er Jahren konnten Simulationen die Erstentdeckung bestätigen. Das war aber für die Benennung zu spät",
+        "Technetium wird in der Medizin als Radiopharmakon verwendet.",
+        "Es war das erste Element, das synthetisch hergestellt wurde.",
+        "Technetium ist das leichteste Element, das nur im Mikrogrammbereich in der Erdkruste vorkommt.",
+        "Polinium, Ilmenium, Pelopium, Davyum, Lucium, Nipponium und Masurium waren die Namen, die vermeintliche Entdecker diesem Element gaben."
+      ],
+      "en": [
+        "It is the lightest element with no stable isotope.",
+        "When technetium was first reported, the results could not be reproduced. Only in the 1990s did simulations support the original claim, but by then it was too late to influence the naming.",
+        "Technetium is used in medicine as a radiopharmaceutical.",
+        "It was the first element to be artificially produced.",
+        "Technetium is the lightest element that occurs in the Earth's crust only in trace amounts on the order of micrograms.",
+        "Polinium, Ilmenium, Pelopium, Davyum, Lucium, Nipponium, and Masurium were names given to this element by supposed discoverers."
+      ]
+    },
+    "tom_lehrer_order": 75,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 5
+      },
+      "wide": {
+        "x": 21,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 44,
+    "symbol": "Ru",
+    "names": {
+      "en": "Ruthenium",
+      "de": "Ruthenium"
+    },
+    "group": "8",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Im Oktober 2017 gelangte radioaktives Ru-106 im Südural in die Atmosphäre und wurde in Europa nachgewiesen. Die freigesetzte Aktivität wurde mit 100–300 TBq abgeschätzt, eine für die lokale Bevölkerung riskante Menge. Dafür wurde nie jemand zur Verantwortung gezogen.",
+        "Ruthenium zählt zu den seltensten nicht radioaktiven Elementen auf der Erde.",
+        "Ruthenium ist nach Russland benannt, da es im Ural entdeckt wurde."
+      ],
+      "en": [
+        "In October 2017, radioactive Ru-106 was released into the atmosphere in the southern Urals and was subsequently detected across Europe. The released activity was estimated at 100–300 TBq, a level considered potentially hazardous for the local population. No one was ever held accountable for the incident.",
+        "Ruthenium is one of the rarest non-radioactive elements in the Earth's crust.",
+        "Ruthenium is named after Russia (Ruthenia), as it was discovered in the Ural region."
+      ]
+    },
+    "tom_lehrer_order": 15,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 5
+      },
+      "wide": {
+        "x": 22,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 45,
+    "symbol": "Rh",
+    "names": {
+      "en": "Rhodium",
+      "de": "Rhodium"
+    },
+    "group": "9",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Rhodium wird in der Schmuckindustrie verwendet.",
+        "Viele Rhodiumsalze sind rosenrot. Daher der Name, der aus dem Griechischen kommt und „rosenrot“ bedeutet."
+      ],
+      "en": [
+        "Rhodium is used in the jewelry industry.",
+        "Many rhodium salts are rose-colored; hence the name, which is derived from the Greek word for 'rose-red'."
+      ]
+    },
+    "tom_lehrer_order": 95,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 5
+      },
+      "wide": {
+        "x": 23,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 46,
+    "symbol": "Pd",
+    "names": {
+      "en": "Palladium",
+      "de": "Palladium"
+    },
+    "group": "10",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Palladium besitzt für Wasserstoff die höchste Absorptionsfähigkeit aller Elemente. Bei Raumtemperatur kann es das 900-fache des eigenen Volumens binden.",
+        "Fleischmann und Pons behaupteten 1989, dass sie mit Palladium und Deuterium in einer elektrochemischen Zelle Kernfusion erzeugen konnten. Diese Behauptung wurde jedoch nie bestätigt."
+      ],
+      "en": [
+        "Palladium exhibits the highest hydrogen absorption capacity of all elements. At room temperature, it can absorb up to 900 times its own volume.",
+        "In 1989, Fleischmann and Pons claimed that they had achieved nuclear fusion using palladium and deuterium in an electrochemical cell. However, this claim was never confirmed."
+      ]
+    },
+    "tom_lehrer_order": 70,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 5
+      },
+      "wide": {
+        "x": 24,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 47,
+    "symbol": "Ag",
+    "names": {
+      "en": "Silver",
+      "de": "Silber"
+    },
+    "group": "11",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Argentinien ist das einzige Land, das nach einem Element, Silber, benannt wurde. Viele Elemente wurden jedoch nach Ländern benannt.",
+        "Das meiste Silber wird in Mexiko produziert.",
+        "Größter Silberproduzent in Europa im Mittelalter war Schwaz.",
+        "Im größten Teil der Geschichte war Silber das Metall, aus dem die Münzen gemacht wurden.",
+        "Silber besitzt die höchste elektrische Leitfähigkeit aller Metalle.",
+        "Kolloidales Silber ist bei Esoterikern ein beliebtes Heilmittel. Es führt jedoch zu einer Blauverfärbung der Haut, die nicht wieder rückgängig gemacht werden kann."
+      ],
+      "en": [
+        "Argentina is the only country named after an element, namely silver. However, many elements have been named after countries.",
+        "Most of the world's silver is produced in Mexico.",
+        "The largest silver producer in Europe during the Middle Ages was Schwaz.",
+        "For most of history, silver was the primary metal used for coinage.",
+        "Silver has the highest electrical conductivity of all metals.",
+        "Colloidal silver is a popular remedy among alternative medicine practitioners; however, it can cause irreversible blue-gray discoloration of the skin."
+      ]
+    },
+    "tom_lehrer_order": 43,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 5
+      },
+      "wide": {
+        "x": 25,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 48,
+    "symbol": "Cd",
+    "names": {
+      "en": "Cadmium",
+      "de": "Cadmium"
+    },
+    "group": "12",
+    "block": "d",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "1942 benutzte der Physiker Enrico Fermi Cadmiumstäbe beim Bau des ersten Atomreaktors der Welt. Diese Stäbe konnte man in den Reaktor hinein- und hinausschieben. Auf diese Weise konnte der Reaktor kontrolliert werden.",
+        "Cadmium ist ein sehr seltenes Element. Es gibt keine abbauwürdigen Lagerstätten. Cadmium wird ausschließlich als Nebenprodukt bei der Zinkverhüttung, in kleinem Umfang auch bei der Blei- und Kupferverhüttung gewonnen.",
+        "Obwohl Cadmium giftig ist, wurde Cadmiumsulfid früher als Gelb- und Orangepigment in Haushaltsplastikschüsseln verwendet."
+      ],
+      "en": [
+        "In 1942, the physicist Enrico Fermi used cadmium control rods in the construction of the world's first nuclear reactor. These rods could be inserted into or withdrawn from the reactor, allowing it to be controlled.",
+        "Cadmium is a relatively rare element and does not occur in economically viable primary deposits. It is obtained almost exclusively as a by-product of zinc smelting, and to a lesser extent from lead and copper smelting.",
+        "Although cadmium is toxic, cadmium sulfide was historically used as a yellow and orange pigment in household plastic bowls."
+      ]
+    },
+    "tom_lehrer_order": 78,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 5
+      },
+      "wide": {
+        "x": 26,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 49,
+    "symbol": "In",
+    "names": {
+      "en": "Indium",
+      "de": "Indium"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Indium besteht zu 95,71 % aus In-115, das eine Halbwertszeit von 4,4 × 10^14 Jahren hat. Der Rest besteht aus stabilem In-113.",
+        "Neben Rhenium ist Indium das zweite Element, welches natürlicherweise einen höheren Anteil radioaktiver Isotope als stabile Isotope in seiner Zusammensetzung aufweist.",
+        "Obwohl Indium zu 95,71 % aus einem radioaktiven Isotop besteht, ist es weniger radioaktiv als Kalium."
+      ],
+      "en": [
+        "Indium consists of 95.71% In-115, which has a half-life of 4.4 × 10^14 years. The remainder consists of stable In-113.",
+        "Alongside rhenium, indium is the only element whose natural isotopic composition contains a higher proportion of radioactive isotopes than stable ones.",
+        "Although indium consists of 95.71% of a radioactive isotope, it is less radioactive than potassium."
+      ]
+    },
+    "tom_lehrer_order": 27,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 5
+      },
+      "wide": {
+        "x": 27,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 50,
+    "symbol": "Sn",
+    "names": {
+      "en": "Tin",
+      "de": "Zinn"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Zinn hat mit 10 Isotopen die meisten stabilen Isotope aller Elemente. Ein Grund für die hohe Zahl stabiler Isotope ist, dass die Ordnungszahl 50 eine „magische Zahl“ ist.",
+        "Erst durch Zinn konnte das moderne Flachglas hergestellt werden. Das flüssige Glas wird auf ein Zinnbad gegossen, wo es schwimmend langsam abkühlt, fest wird und kontinuierlich abgezogen wird.",
+        "Zinn wandelt sich unter 13,2 °C in eine voluminösere Modifikation um. Dadurch löst sich die Kristallstruktur auf und Zinn wird zu einem Pulver. Dieser Effekt wird als Zinnpest bezeichnet."
+      ],
+      "en": [
+        "Tin has the highest number of stable isotopes of any element, with ten. One reason for this large number is that atomic number 50 is a “magic number.”",
+        "Modern flat glass production became possible through the use of tin. Molten glass is poured onto a bath of molten tin, where it floats, cools slowly, solidifies, and is continuously drawn off.",
+        "Below 13.2 °C, tin transforms into a more voluminous allotrope. As a result, the crystal structure breaks down and tin turns into a powder. This phenomenon is known as tin pest."
+      ]
+    },
+    "tom_lehrer_order": 101,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 5
+      },
+      "wide": {
+        "x": 28,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 51,
+    "symbol": "Sb",
+    "names": {
+      "en": "Antimony",
+      "de": "Antimon"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Magische Säure, die stärkste Supersäure, besteht aus Antimonpentafluorid und Fluorsulfonsäure. Sie ist 2 × 10^19 mal stärker als Schwefelsäure.",
+        "Antimontrioxid und Antimonpentoxid sind Teil vieler Brandschutzsysteme."
+      ],
+      "en": [
+        "Magic acid, the strongest superacid, consists of antimony pentafluoride and fluorosulfuric acid. It is about 2 × 10^19 times stronger than sulfuric acid.",
+        "Antimony trioxide and antimony pentoxide are components of many flame retardant systems."
+      ]
+    },
+    "tom_lehrer_order": 1,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 5
+      },
+      "wide": {
+        "x": 29,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 52,
+    "symbol": "Te",
+    "names": {
+      "en": "Tellurium",
+      "de": "Tellur"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Tellur zeigt von allen Elementen die höchste Affinität zu Gold",
+        "Tellur ist ungefähr so selten wie Gold, allerdings weitaus billiger.",
+        "Tellur ist nach dem lateinischen Gott der Erde, Tellus, benannt. Tellus ist das römische Äquivalent zur griechischen Göttin Gaia.",
+        "Nur ca. ein Drittel des Tellurs besteht aus stabilen Isotopen. Der Rest besteht aus radioaktiven Isotopen mit Halbwertszeiten jenseits des zehntausendfachen des Alters des Universums.",
+        "Te-128 gilt als das Isotop mit dem langsamsten Zerfall aller nicht stabilen Isotope sämtlicher Elemente. Es hat eine Halbwertszeit von 2,2 × 10^24 Jahren. Das ist 160 Billionen mal so lang wie das Alter des Universums.",
+        "Tellur hat eine größere Molmasse als Iod, dem nächsten Element im Periodensystem."
+      ],
+      "en": [
+        "Tellurium exhibits the highest affinity for gold among all elements.",
+        "Tellurium is approximately as rare as gold, but significantly less expensive.",
+        "Tellurium is named after the Latin earth goddess Tellus, the Roman counterpart of the Greek goddess Gaia.",
+        "Only about one third of tellurium consists of stable isotopes; the remainder consists of radioactive isotopes with half-lives exceeding ten thousand times the age of the universe.",
+        "Te-128 is considered the isotope with the slowest decay of all non-stable isotopes. It has a half-life of 2.2 × 10^24 years, which is about 160 trillion times the age of the universe.",
+        "Tellurium has a higher molar mass than iodine, the next element in the periodic table."
+      ]
+    },
+    "tom_lehrer_order": 77,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 5
+      },
+      "wide": {
+        "x": 30,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 53,
+    "symbol": "I",
+    "names": {
+      "en": "Iodine",
+      "de": "Iod"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Iod ist eines der wenigen Elemente, die sublimieren, also direkt vom festen in den gasförmigen Zustand übergehen. Es kann zwar auch schmelzen, aber die Wärmezufuhr muss sehr rasch erfolgen, bevor das Iod weg sublimiert.",
+        "Ioddämpfe sind violett, daher kommt auch der Name Iod, der sich vom altgriechischen Wort „ioeides“ (ιο-ειδής) für „veilchenfarben, violett“ ableitet.",
+        "Iodmangel ist die häufigste Ursache für Schilddrüsenvergrößerung (Kropf). Dagegen wurden in vielen Staaten Jodsalze eingeführt, um die Bevölkerung mit Jod zu versorgen und so Kropf zu verhindern. Esoteriker verteufeln diese Vorsorge, verteufeln die sogenannte „westliche Nachsorgemedizin“ wegen angeblich mangelnder Vorsorge. Esoteriker meditieren sehr viel, um ihr Gehirn erfolgreich auszuschalten.",
+        "Iod färbt lösliche Stärke tiefblau. Diese Reaktion wird in der Chemie als Nachweis für Iod verwendet."
+      ],
+      "en": [
+        "Iodine is one of the few elements that sublime, i.e., transition directly from the solid to the gaseous state. Although it can also melt, heat must be applied rapidly to prevent sublimation.",
+        "Iodine vapors are violet, which is the origin of the name iodine, derived from the Ancient Greek word \"ioeides\" (ιο-ειδής), meaning \"violet-colored.\"",
+        "Iodine deficiency is the most common cause of thyroid enlargement (goiter). To prevent this, iodized salt has been introduced in many countries to ensure adequate iodine intake. Some alternative medicine proponents criticize this measure and question aspects of conventional preventive healthcare.",
+        "Iodine produces a deep blue coloration with soluble starch. This reaction is used in chemistry as a qualitative test for iodine."
+      ]
+    },
+    "tom_lehrer_order": 29,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 5
+      },
+      "wide": {
+        "x": 31,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 54,
+    "symbol": "Xe",
+    "names": {
+      "en": "Xenon",
+      "de": "Xenon"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 5,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Xenon hat als einziges Edelgas mehrere, bei Normalbedingungen stabile Verbindungen.",
+        "Xenon wird als Narkosemittel verwendet",
+        "Es gibt keine Verbindung, die aus mehr als einem Xenonatom besteht."
+      ],
+      "en": [
+        "Xenon is the only noble gas that forms multiple compounds stable under ambient conditions.",
+        "Xenon is used as an anesthetic.",
+        "No compounds are known that contain more than one xenon atom."
+      ]
+    },
+    "tom_lehrer_order": 93,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 5
+      },
+      "wide": {
+        "x": 32,
+        "y": 5
+      }
+    }
+  },
+  {
+    "number": 55,
+    "symbol": "Cs",
+    "names": {
+      "en": "Cesium",
+      "de": "Caesium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Gasförmiges Caesium hat einen ungewöhnlichen Brechungsindex kleiner als eins. Das bedeutet, dass die Phasengeschwindigkeit des Lichts größer als im Vakuum ist. Das steht aber nicht im Widerspruch zur Relativitätstheorie.",
+        "Caesium ist ein Reinelement.",
+        "Caesium ist eines der wenigen Metalle, die nicht grau bis silbern sind. Caesium ist goldgelb glänzend."
+      ],
+      "en": [
+        "Gaseous caesium exhibits an unusual refractive index of less than one. This implies that the phase velocity of light exceeds that in a vacuum; however, this does not contradict the theory of relativity.",
+        "Caesium is an element with only one naturally occurring isotope.",
+        "Caesium is one of the few metals that are not gray to silvery in appearance; it has a golden-yellow metallic luster."
+      ]
+    },
+    "tom_lehrer_order": 65,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 6
+      },
+      "wide": {
+        "x": 1,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 56,
+    "symbol": "Ba",
+    "names": {
+      "en": "Barium",
+      "de": "Barium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Obwohl Barium giftig ist, wird es in der Medizin als Kontrastmittel für den Magen verwendet.",
+        "Bariumsulfat wird oft als Farbpigment verwendet, weil es einerseits brillant ist und andererseits nicht so abrasiv ist wie Titandioxid."
+      ],
+      "en": [
+        "Although barium is toxic, it is used in medicine as a contrast agent for imaging of the gastrointestinal tract.",
+        "Barium sulfate is often used as a pigment because it is both highly bright and less abrasive than titanium dioxide."
+      ]
+    },
+    "tom_lehrer_order": 49,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 6
+      },
+      "wide": {
+        "x": 2,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 57,
+    "symbol": "La",
+    "names": {
+      "en": "Lanthanum",
+      "de": "Lanthan"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Lanthanhydrid (LaH10) ist ein Supraleiter mit einer Sprungtemperatur von 250 K (−23 °C) bei einem Druck von ungefähr 170 GPa.",
+        "Lanthan (griechisch lanthanein „versteckt“) wurde 1839 von Carl Gustav Mosander entdeckt. Aus einem vermeintlich reinen Cernitrat gewann er durch fraktionierte Kristallisation Lanthansulfat."
+      ],
+      "en": [
+        "Lanthanum hydride (LaH10) is a superconductor with a critical temperature of 250 K (−23 °C) at a pressure of approximately 170 GPa.",
+        "Lanthanum (from the Greek \"lanthanein,\" meaning \"to lie hidden\") was discovered in 1839 by Carl Gustav Mosander. From what was believed to be pure cerium nitrate, he obtained lanthanum sulfate by fractional crystallization."
+      ]
+    },
+    "tom_lehrer_order": 21,
+    "positions": {
+      "standard": {
+        "x": 3,
+        "y": 9
+      },
+      "wide": {
+        "x": 3,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 58,
+    "symbol": "Ce",
+    "names": {
+      "en": "Cerium",
+      "de": "Cer"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Obwohl Auer von Welsbach viele Seltene Erden entdeckt hat und mit Glühstrümpfen zur Steigerung der Lichtausbeute für Gaslicht großen Erfolg hatte und damit berühmt wurde - Auerlicht - ist nur seine Erfindung Cereisen als Zündstein heute noch unverändert im Einsatz.",
+        "Cer wurde nach dem Zwergplaneten Ceres benannt."
+      ],
+      "en": [
+        "Although Carl Auer von Welsbach discovered many rare earth elements and achieved great success with gas mantles that increased the luminous efficiency of gas lighting—becoming famous for the so-called Auer light—only his invention of cerium iron (ferrocerium) as a flint remains in widespread use today.",
+        "Cerium was named after the dwarf planet Ceres."
+      ]
+    },
+    "tom_lehrer_order": 64,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 9
+      },
+      "wide": {
+        "x": 4,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 59,
+    "symbol": "Pr",
+    "names": {
+      "en": "Praseodymium",
+      "de": "Praseodym"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Von der Grünfärbung seiner Verbindungen kommt der Name des Praseodyms: Das griechische Wort πράσινος prásinos bedeutet „grün“, δίδυμος didymos „doppelt“ oder „Zwilling“.",
+        "Praseodym ist ein Reinelement.",
+        "Didym, Abkürzung Di, wurde lange Zeit als chemisches Element angesehen, bis es von Per Teodor Cleve als Zusammensetzung zweier Elemente erkannt wurde, die 1885 von Carl Auer von Welsbach schließlich als Praseodym und Neodym isoliert wurden."
+      ],
+      "en": [
+        "The name praseodymium is derived from the green color of its compounds: the Greek word \"prásinos\" (πράσινος) means \"green,\" and \"didymos\" (δίδυμος) means \"double\" or \"twin.\"",
+        "Praseodymium is an element with only one naturally occurring isotope.",
+        "Didymium (symbol Di) was long considered a chemical element until Per Teodor Cleve recognized it as a mixture of two elements, which were finally isolated in 1885 by Carl Auer von Welsbach as praseodymium and neodymium."
+      ]
+    },
+    "tom_lehrer_order": 67,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 9
+      },
+      "wide": {
+        "x": 5,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 60,
+    "symbol": "Nd",
+    "names": {
+      "en": "Neodymium",
+      "de": "Neodym"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Neodym-Eisen-Bor (Nd2Fe14B) ist der Werkstoff, aus dem derzeit die stärksten Dauermagnete hergestellt werden können.",
+        "Der wichtigste Lieferant mit 91 % der Weltproduktion ist China."
+      ],
+      "en": [
+        "Neodymium-iron-boron (Nd2Fe14B) is currently used to manufacture the strongest permanent magnets.",
+        "The largest supplier, accounting for about 91% of global production, is China."
+      ]
+    },
+    "tom_lehrer_order": 10,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 9
+      },
+      "wide": {
+        "x": 6,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 61,
+    "symbol": "Pm",
+    "names": {
+      "en": "Promethium",
+      "de": "Promethium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Promethium ist neben Technetium das zweite Element unter der Ordnungszahl 81 ohne stabile Isotope.",
+        "Durch die Entdeckung von Promethium im Jahr 1945 wurde die damals letzte Lücke im Periodensystem geschlossen."
+      ],
+      "en": [
+        "Promethium, together with technetium, is one of the only two elements with atomic numbers below 81 that have no stable isotopes.",
+        "The discovery of promethium in 1945 closed what was then the last remaining gap in the periodic table."
+      ]
+    },
+    "tom_lehrer_order": 71,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 9
+      },
+      "wide": {
+        "x": 7,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 62,
+    "symbol": "Sm",
+    "names": {
+      "en": "Samarium",
+      "de": "Samarium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Samarium ist ein geopolitisch wichtiges Element. Es wird derzeit fast ausschließlich in China gewonnen. Ein F-35-Kampfjet enthält 5 bis 9 kg Samarium. Es ist damit ein geopolitisch wichtiger Rohstoff, da die USA und ihre Verbündeten auf Samarium angewiesen sind, um ihre militärische Überlegenheit zu erhalten.",
+        "Samarium besteht zu mehr als einem Viertel aus radioaktiven Isotopen mit Halbwertszeiten von mehr als des hundertfachen des Alters des Universums.",
+        "Die Sm–Nd-Datierung gehört zu den wichtigsten Methoden zur Erforschung der frühen Erdgeschichte. Samarium und Neodym verhalten sich geochemisch fast identisch — aber eben nicht ganz. Genau dieser kleine Unterschied erlaubt es Geologen, Milliarden Jahre alte Prozesse im Erdmantel und in uralten Gesteinen zu rekonstruieren. Das System ist dabei weit mehr als nur eine Datierungsmethode: Es gilt als ein Fenster in die frühe Entwicklung der Erde.",
+        "Der Mineralname Samarskit und indirekt auch das chemische Element Samarium wurden zu Ehren von Vasily Samarsky-Bykhovets benannt. Damit war er die erste Person, nach der ein chemisches Element benannt wurde."
+      ],
+      "en": [
+        "Samarium is a geopolitically important element. It is currently produced almost exclusively in China. An F-35 fighter aircraft contains approximately 5 to 9 kg of samarium, making it a strategically important raw material, as the United States and its allies depend on samarium to maintain their military capabilities.",
+        "More than one quarter of naturally occurring samarium consists of radioactive isotopes with half-lives exceeding one hundred times the age of the universe.",
+        "The Sm–Nd dating system is one of the most important methods for studying the early history of the Earth. Samarium and neodymium behave almost identically geochemically—but not entirely. This subtle difference allows geologists to reconstruct processes in the Earth's mantle and in ancient rocks that occurred billions of years ago. The system is therefore far more than merely a dating method: it is regarded as a window into the Earth's early evolution.",
+        "The mineral samarskite and, indirectly, the chemical element samarium were named in honor of Vasily Samarsky-Bykhovets. He thus became the first person after whom a chemical element was named."
+      ]
+    },
+    "tom_lehrer_order": 44,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 9
+      },
+      "wide": {
+        "x": 8,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 63,
+    "symbol": "Eu",
+    "names": {
+      "en": "Europium",
+      "de": "Europium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Europium ist das erste von zwei Elementen, das nach einem Kontinent benannt wurde. Americium, das andere Element, steht im PSE genau darunter.",
+        "Ein rot fluoreszierender, europiumhaltiger Leuchtstoff ist in Euroscheinen enthalten, um Fälschungen zu erschweren."
+      ],
+      "en": [
+        "Europium was the first of only two elements to be named after a continent. Americium, the other such element, is located directly below it in the periodic table.",
+        "A red fluorescent europium-containing phosphor is incorporated into euro banknotes as a security feature to make counterfeiting more difficult."
+      ]
+    },
+    "tom_lehrer_order": 17,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 9
+      },
+      "wide": {
+        "x": 9,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 64,
+    "symbol": "Gd",
+    "names": {
+      "en": "Gadolinium",
+      "de": "Gadolinium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Gadolinium hat mit 49.000 barn wegen seines enthaltenen Isotops Gd-157 (mit 254.000 barn) den höchsten Einfangquerschnitt für thermische Neutronen aller bekannten stabilen Elemente",
+        "Gadolinium ist neben Dysprosium, Holmium, Erbium, Terbium und Thulium eines der Lanthanoide, das ferromagnetisch ist.",
+        "Mit einer Curie-Temperatur von 19,3 °C besitzt es die höchste Curie-Temperatur aller Lanthanoide, nur Eisen, Cobalt und Nickel besitzen höhere."
+      ],
+      "en": [
+        "Gadolinium, due to the presence of the isotope Gd-157 (254,000 barns), has the highest thermal neutron capture cross section of all known stable elements, with a value of about 49,000 barns.",
+        "Alongside dysprosium, holmium, erbium, terbium, and thulium, gadolinium is one of the ferromagnetic lanthanides.",
+        "With a Curie temperature of 19.3 °C, gadolinium has the highest Curie temperature of all lanthanides; only iron, cobalt, and nickel have higher Curie temperatures."
+      ]
+    },
+    "tom_lehrer_order": 38,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 9
+      },
+      "wide": {
+        "x": 10,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 65,
+    "symbol": "Tb",
+    "names": {
+      "en": "Terbium",
+      "de": "Terbium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Terbium ist ein Reinelement.",
+        "Terbium konnte erst nach 1945 rein dargestellt werden, obwohl es schon 100 Jahre zuvor entdeckt wurde.",
+        "Es sind keine Terbium-Minerale bekannt, das Element kommt stets vergesellschaftet mit anderen schweren Seltenerdelementen in Erzen vor."
+      ],
+      "en": [
+        "Terbium is an element with only one naturally occurring isotope.",
+        "Although terbium had been discovered a century earlier, it was not isolated in pure form until after 1945.",
+        "There are no known terbium minerals; the element always occurs together with other heavy rare earth elements in ores."
+      ]
+    },
+    "tom_lehrer_order": 57,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 9
+      },
+      "wide": {
+        "x": 11,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 66,
+    "symbol": "Dy",
+    "names": {
+      "en": "Dysprosium",
+      "de": "Dysprosium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Dysprosium besitzt zusammen mit Holmium das höchste magnetische Moment (10,6 μB) aller natürlich vorkommenden chemischen Elemente.",
+        "Dysprosium konnte erst nach 1950 mittels Ionenchromatografie in reiner Form dargestellt werden, obwohl es schon 1886 entdeckt wurde."
+      ],
+      "en": [
+        "Dysprosium, together with holmium, has the highest magnetic moment (10.6 μB) of all naturally occurring chemical elements.",
+        "Although dysprosium was discovered in 1886, it was not isolated in pure form until after 1950 using ion-exchange chromatography."
+      ]
+    },
+    "tom_lehrer_order": 62,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 9
+      },
+      "wide": {
+        "x": 12,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 67,
+    "symbol": "Ho",
+    "names": {
+      "en": "Holmium",
+      "de": "Holmium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Holmium wurde nach Stockholm benannt, der Hauptstadt Schwedens, die auf Lateinisch Holmia heißt.",
+        "Holmium wurde bereits 1878 entdeckt, reines Holmium wurde jedoch erst 1940 isoliert."
+      ],
+      "en": [
+        "Holmium is named after Stockholm, the capital of Sweden, which is called Holmia in Latin.",
+        "Although holmium was discovered in 1878, pure holmium was not isolated until 1940."
+      ]
+    },
+    "tom_lehrer_order": 50,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 9
+      },
+      "wide": {
+        "x": 13,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 68,
+    "symbol": "Er",
+    "names": {
+      "en": "Erbium",
+      "de": "Erbium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Erbium-dotierte Lichtwellenleiter werden für optische Verstärker verwendet, die in der Lage sind, ein Lichtsignal zu verstärken, ohne es zuvor in ein elektrisches Signal zu wandeln."
+      ],
+      "en": [
+        "Erbium-doped optical fibers are used for optical amplifiers that can amplify a light signal without the need to convert it to an electrical signal first."
+      ]
+    },
+    "tom_lehrer_order": 53,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 9
+      },
+      "wide": {
+        "x": 14,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 69,
+    "symbol": "Tm",
+    "names": {
+      "en": "Thulium",
+      "de": "Thulium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Thulium ist damit abgesehen vom instabilen Promethium das seltenste Lanthanoid. Thulium ist jedoch häufiger als Elemente wie Gold, Platin, Silber oder Iod.",
+        "Thulium ist ein Reinelement."
+      ],
+      "en": [
+        "With the exception of unstable promethium, thulium is the rarest lanthanide. However, thulium is more abundant than elements such as gold, platinum, silver, or iodine.",
+        "Thulium is an element with only one naturally occurring isotope."
+      ]
+    },
+    "tom_lehrer_order": 31,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 9
+      },
+      "wide": {
+        "x": 15,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 70,
+    "symbol": "Yb",
+    "names": {
+      "en": "Ytterbium",
+      "de": "Ytterbium"
+    },
+    "group": "lanthanide",
+    "block": "f",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Experimentell wurde Ytterbium als Alternative zu Caesium für den Betrieb von Atomuhren untersucht. Dabei konnte eine viermal so hohe Präzision wie bei einer Caesium-Atomuhr gemessen werden."
+      ],
+      "en": [
+        "Experimentell wurde Ytterbium als Alternative zu Caesium für den Betrieb von Atomuhren untersucht. Dabei konnte eine viermal so hohe Präzision wie bei einer Caesium-Atomuhr gemessen werden."
+      ]
+    },
+    "tom_lehrer_order": 34,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 9
+      },
+      "wide": {
+        "x": 16,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 71,
+    "symbol": "Lu",
+    "names": {
+      "en": "Lutetium",
+      "de": "Lutetium"
+    },
+    "group": "lanthanide",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Es ist das seltenste Lanthanoid nach dem instabilen Promethium und Thulium, aber häufiger als Elemente wie Silber, Quecksilber oder Bismut.",
+        "Der langsame Zerfall von Lu-176 zu Hf-176 kann zur Altersbestimmung sehr alter Gesteine verwendet werden.",
+        "Wegen der Lanthanoidenkontraktion hat Lutetium den kleinsten Atomradius und die höchste Dichte."
+      ],
+      "en": [
+        "Lutetium is the rarest lanthanide after unstable promethium and thulium, but it is more abundant than elements such as silver, mercury, or bismuth.",
+        "The slow decay of Lu-176 to Hf-176 can be used for the dating of very old rocks.",
+        "Due to the lanthanide contraction, lutetium has the smallest atomic radius and the highest density of all lanthanides."
+      ]
+    },
+    "tom_lehrer_order": 19,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 9
+      },
+      "wide": {
+        "x": 17,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 72,
+    "symbol": "Hf",
+    "names": {
+      "en": "Hafnium",
+      "de": "Hafnium"
+    },
+    "group": "4",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Der Betastrahler Hf-182 zerfällt mit einer Halbwertszeit von etwa 8,9 Mio. Jahren in das stabile Wolfram-Isotop W-182. Dieses Zerfallssystem wurde genutzt, um die Bildung des Mondes und die Kernbildung der Erde auf einen Zeitraum innerhalb der ersten 50 Mio. Jahre des Sonnensystems einzugrenzen.",
+        "Hafniumlegierungen werden in der Kerntechnik für Steuerstäbe von Kernreaktoren eingesetzt. Aufgrund des hohen Preises sind sie besonders für militärische Anwendungen wie Reaktoren in Atom-U-Booten von Bedeutung.",
+        "Hafnium wurde nach dem lateinischen Namen der Stadt Kopenhagen, Hafnia, benannt, in der das Element entdeckt wurde."
+      ],
+      "en": [
+        "Hf-182, a beta emitter, decays into the stable tungsten isotope W-182 with a half-life of about 8.9 million years. This decay system has been used to constrain the formation of the Moon and the Earth's core to within the first 50 million years of the Solar System.",
+        "Hafnium alloys are used in nuclear technology for the control rods of nuclear reactors. Due to their high cost, they are particularly important for military applications such as reactors in nuclear submarines.",
+        "Hafnium was named after Hafnia, the Latin name of the city of Copenhagen, where the element was discovered."
+      ]
+    },
+    "tom_lehrer_order": 52,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 6
+      },
+      "wide": {
+        "x": 18,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 73,
+    "symbol": "Ta",
+    "names": {
+      "en": "Tantalum",
+      "de": "Tantal"
+    },
+    "group": "5",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Tantal gehört trotz seines negativen Normalpotenzials zu den korrosionsbeständigsten Metallen, da es eine äußerst stabile und kompakte Oxidschicht bildet.",
+        "Ähnlich wie bei seinem leichteren Homologen Niob bildet auch Tantal in wässriger Lösung keine stabilen einfachen Kationen. Selbst bei sehr niedrigen pH-Werten sind Spezies wie Ta3+ nicht beständig, da sie sofort zu Oxid- und Hydroxidverbindungen hydrolysieren."
+      ],
+      "en": [
+        "Tantal is one of the most corrosion-resistant metals because it forms a highly stable and compact oxide layer despite its negative standard potential.",
+        "Similar to its lighter homologue niobium, tantalum does not form stable simple cations in aqueous solution. Even at very low pH values, species such as Ta3+ are not stable, as they hydrolyze immediately to form oxide and hydroxide species."
+      ]
+    },
+    "tom_lehrer_order": 74,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 6
+      },
+      "wide": {
+        "x": 19,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 74,
+    "symbol": "W",
+    "names": {
+      "en": "Wolfram",
+      "de": "Wolfram"
+    },
+    "group": "6",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Wolfram hat fast die gleiche Dichte wie Gold und wird daher oft zum Fälschen von Goldbarren verwendet.",
+        "Wolfram hat den höchsten Siedepunkt aller Elemente.",
+        "Wolframcarbid ist fast so hart wie Diamant und wird zur Herstellung von Schmuck verwendet."
+      ],
+      "en": [
+        "Tungsten has almost the same density as gold and is therefore often used to counterfeit gold bars.",
+        "Tungsten has the highest boiling point of all elements.",
+        "Tungsten carbide is almost as hard as diamond and is used in the manufacture of jewelry."
+      ]
+    },
+    "tom_lehrer_order": 100,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 6
+      },
+      "wide": {
+        "x": 20,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 75,
+    "symbol": "Re",
+    "names": {
+      "en": "Rhenium",
+      "de": "Rhenium"
+    },
+    "group": "7",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Es ist das einzige Element, dass nach einem Fluss, dem Rhein, benannt ist.",
+        "Neben Indium ist Rhenium das zweite Element, welches natürlicherweise einen höheren Anteil radioaktiver Isotope als stabile Isotope in seiner Zusammensetzung aufweist.",
+        "Rhenium ist rund 34 Mal radioaktiver als Kalium, trotzdem trägt es kaum zur natürlichen Radioaktivität der Erde bei.",
+        "Rhenium ist das seltenste nicht-radioaktive Element der Erde."
+      ],
+      "en": [
+        "It is the only element named after a river, the Rhine.",
+        "Alongside indium, rhenium is the second element whose natural isotopic composition contains a higher proportion of radioactive isotopes than stable ones.",
+        "Rhenium is about 34 times more radioactive than potassium, yet it contributes only negligibly to the Earth's natural radioactivity.",
+        "Rhenium is the rarest non-radioactive element on Earth."
+      ]
+    },
+    "tom_lehrer_order": 8,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 6
+      },
+      "wide": {
+        "x": 21,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 76,
+    "symbol": "Os",
+    "names": {
+      "en": "Osmium",
+      "de": "Osmium"
+    },
+    "group": "8",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Osmium hat mit 22,6 g/cm3 die höchste Dichte.",
+        "Der Name Osmium entstammt dem rettichartigen Geruch (altgriechisch ὀσμή osmē „Geruch, Gestank“) seines in geringer Konzentration immer vorhandenen flüchtigen Tetroxids."
+      ],
+      "en": [
+        "Osmium has the highest density of all elements at 22.6 g/cm3.",
+        "The name osmium is derived from the smell (from the Greek word ὀσμή, osmē, meaning \"smell\" or \"stink\") of its volatile tetroxide, which is always present in small concentrations."
+      ]
+    },
+    "tom_lehrer_order": 22,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 6
+      },
+      "wide": {
+        "x": 22,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 77,
+    "symbol": "Ir",
+    "names": {
+      "en": "Iridium",
+      "de": "Iridium"
+    },
+    "group": "9",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Iridium ist nach Rhenium zusammen mit Rhodium und Ruthenium eines der seltensten nicht-radioaktiven Metalle.",
+        "Iridium ist das einzige Element, von dem eine Verbindung mit der Oxidationsstufe +9 hergestellt wurde."
+      ],
+      "en": [
+        "Iridium, along with rhodium and ruthenium, is one of the rarest non-radioactive metals, second only to rhenium.",
+        "Iridium is the only element for which a compound with an oxidation state of +9 has been synthesized."
+      ]
+    },
+    "tom_lehrer_order": 40,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 6
+      },
+      "wide": {
+        "x": 23,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 78,
+    "symbol": "Pt",
+    "names": {
+      "en": "Platinum",
+      "de": "Platin"
+    },
+    "group": "10",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Im 17. Jahrhundert wurde Platin in den spanischen Kolonien als lästiges Begleitmaterial beim Goldsuchen zu einem großen Problem. Man hielt es für „unreifes“ Gold und warf es wieder in die Flüsse Ecuadors zurück",
+        "Der internationale Kilogrammprototyp, der bis 2019 das Kilogramm definierte, und der internationale Meterprototyp von 1889, der bis 1960 den Meter definierte, bestehen aus einer Legierung von 90 % Platin und 10 % Iridium.",
+        "Die erste hergestellte Edelgasverbindung überhaupt war eine Verbindung von Xenon, Platin und Fluor."
+      ],
+      "en": [
+        "In the 17th century, platinum was considered a nuisance by Spanish colonists in the Americas because it was often found mixed with gold during mining. It was regarded as \"unripe\" gold and was discarded back into the rivers of Ecuador.",
+        "The international prototype of the kilogram, which defined the kilogram until 2019, and the international prototype of the meter from 1889, which defined the meter until 1960, are made of an alloy consisting of 90% platinum and 10% iridium.",
+        "The first noble gas compound ever synthesized was a compound of xenon, platinum, and fluorine."
+      ]
+    },
+    "tom_lehrer_order": 68,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 6
+      },
+      "wide": {
+        "x": 24,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 79,
+    "symbol": "Au",
+    "names": {
+      "en": "Gold",
+      "de": "Gold"
+    },
+    "group": "11",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Alles jemals abgebaute Gold passt in einen Würfel von 23 m Kantenlänge",
+        "Pro Stunde wird mehr Eisen produziert als Gold in der gesamten Weltgeschichte.",
+        "Rubinglas wird aus Gold hergestellt. Es erscheint am Tag grünlich und von innen beleuchtet rot. Es ist die teuerste Glasfärbung.",
+        "Die Goldsuche zerstört durch Cyanide und Quecksilber chemisch die Umwelt. Durch Auswaschen von Waldboden wird auch dieser dauerhaft zerstört.",
+        "Gold ist ein Reinelement.",
+        "Die wenigsten Goldsucher werden reich. Es ist viel wahrscheinlicher, dass jene Leute reich werden, die mit den Goldsuchern Handel treiben.",
+        "Die Alchimisten wollten Gold aus Blei herstellen. Mittlerweile gelingt das tatsächlich, aber dieses Gold ist teurer als natürliches Gold.",
+        "Der Anzug von Ironman besteht aus einer Titan-Gold-Legierung. Solche Legierungen gibt es wirklich.",
+        "Gold hat im geschmolzenen Zustand einen grünlichen Farbton.",
+        "Rutherford hat mittels einer Goldfolie den Atomkern entdeckt.",
+        "Blattgold kann mit einer Dicke von 100 nm hergestellt werden, das ist weniger als die Wellenlänge des sichtbaren Lichts (380-780 nm).",
+        "Die Farbe des Goldes ist ein relativistischer Effekt."
+      ],
+      "en": [
+        "All the gold ever mined would fit into a cube with an edge length of 23 meters.",
+        "More iron is produced every hour than the total amount of gold mined in all of human history.",
+        "Ruby glass is made using gold. It appears greenish in daylight and red when illuminated from within. It is the most expensive glass coloration.",
+        "Gold mining chemically damages the environment through the use of cyanides and mercury. The washing away of forest soil also causes long-term environmental destruction.",
+        "Gold is an element with only one naturally occurring isotope.",
+        "Very few gold prospectors become rich. It is far more likely that the people who trade with the prospectors become wealthy.",
+        "Alchemists sought to produce gold from lead. Today this is actually possible, but such gold is more expensive than naturally occurring gold.",
+        "Ironman's suit is made from a titanium-gold alloy. Such alloys really do exist.",
+        "When molten, gold has a greenish hue.",
+        "Rutherford discovered the atomic nucleus using a thin gold foil.",
+        "Gold leaf can be produced with a thickness of 100 nm, which is less than the wavelength of visible light (380–780 nm).",
+        "The color of gold is a relativistic effect."
+      ]
+    },
+    "tom_lehrer_order": 25,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 6
+      },
+      "wide": {
+        "x": 25,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 80,
+    "symbol": "Hg",
+    "names": {
+      "en": "Mercury",
+      "de": "Quecksilber"
+    },
+    "group": "12",
+    "block": "d",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Am Quecksilber wurde vom niederländischen Physiker Heike Kamerlingh Onnes im Jahre 1911 das erste Mal das Phänomen der Supraleitung entdeckt. Ab einer Temperatur von 4,2 K (-268,9 °C) verschwindet dabei der elektrische Widerstand vollständig.",
+        "Von den chinesischen Alchimisten wurden viele quecksilberhaltige Arzneien zur Lebensverlängerung verschrieben und verursachten einen frühzeitigen Tod der Patienten.",
+        "Der erste Kaiser von China Qui Shihuandi hatte gemäß einiger Quellen in seinem riesigen Grabmal einen Quecksilbersee. Tatsächlich wurden erhöhte Quecksilberkonzentrationen gemessen, weswegen man noch immer mit dessen Freilegung zögert.",
+        "Der niedere Schmelzpunkt des Quecksilbers ist ein relativistischer Effekt.",
+        "Quecksilber ist das einzige Metall mit einem nennenswerten Dampfdruck bei Raumtemperatur und bildet daher einen messbaren einatomigen Metalldampf, der hochgiftig ist.",
+        "Die Alchimisten wollten die Eigenschaften von Quecksilber (metallisch, glänzend) mit den Eigenschaften von Schwefel (fest, gelb) kombinieren. Als bei der Reaktion das blutrote Zinnober entstand, glaubten sie an eine Verbindung mit dem Leben und glaubten, ein Lebenselixier herstellen zu können."
+      ],
+      "en": [
+        "Superconductivity was first discovered in mercury by the Dutch physicist Heike Kamerlingh Onnes in 1911. Below a temperature of 4.2 K (-268.9 °C), the electrical resistance disappears completely.",
+        "Chinese alchemists prescribed many mercury-containing medicines intended to prolong life, which often caused the premature death of the patients.",
+        "According to some sources, the first emperor of China, Qin Shi Huangdi, had a lake of mercury in his enormous tomb. Elevated mercury concentrations have indeed been measured there, which is one reason why archaeologists still hesitate to open it.",
+        "The low melting point of mercury is a relativistic effect.",
+        "Mercury is the only metal with a significant vapor pressure at room temperature and therefore forms a measurable monatomic metal vapor that is highly toxic.",
+        "Alchemists sought to combine the properties of mercury (metallic, shiny) with those of sulfur (solid, yellow). When the blood-red mineral cinnabar formed in the reaction, they associated it with life and believed that it could be used to create an elixir of life."
+      ]
+    },
+    "tom_lehrer_order": 59,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 6
+      },
+      "wide": {
+        "x": 26,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 81,
+    "symbol": "Tl",
+    "names": {
+      "en": "Thallium",
+      "de": "Thallium"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Thallium bevorzugt die Oxidationsstufe +1, während bei den leichteren Elementen seiner Gruppe die Oxidationsstufe +3 dominiert. Dieses Verhalten ist weitgehend auf relativistische Effekte zurückzuführen.",
+        "Erst seit bekannt ist, dass Bismut radioaktiv ist, gilt Thallium als letztes Element der Neptuniumreihe."
+      ],
+      "en": [
+        "Thallium preferentially adopts the oxidation state +1, whereas the lighter elements of its group predominantly show the oxidation state +3. This behavior is largely due to relativistic effects.",
+        "Only since bismuth was discovered to be radioactive has thallium been recognized as the final element of the neptunium decay series."
+      ]
+    },
+    "tom_lehrer_order": 32,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 6
+      },
+      "wide": {
+        "x": 27,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 82,
+    "symbol": "Pb",
+    "names": {
+      "en": "Lead",
+      "de": "Blei"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": true,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Da die Bleiisotope 206, 207 und 208 die Endprodukte der drei natürlichen Zerfallsreihen radioaktiver Elemente sind, ist relativ viel Blei entstanden; es kommt deshalb in der Erdkruste im Vergleich zu anderen ähnlich schweren Elementen wie Quecksilber oder Gold häufig vor.",
+        "Blei ist das schwerste stabile Element.",
+        "Früher wurden Fenster aus kleinen Glasteilen zusammengesetzt, die mit sogenannten Bleiruten verbunden wurden. Die Bleiruten wurden in Form gebogen und die Zwischenräume mit farbigem Glas gefüllt."
+      ],
+      "en": [
+        "Because the lead isotopes 206, 207, and 208 are the end products of the three natural radioactive decay series, large amounts of lead were formed; as a result, lead is relatively abundant in the Earth's crust compared with other similarly heavy elements such as mercury or gold.",
+        "Lead is the heaviest stable element.",
+        "In the past, windows were assembled from small pieces of glass connected with so-called lead cames. The lead strips were bent into shape, and the spaces between them were filled with colored glass."
+      ]
+    },
+    "tom_lehrer_order": 66,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 6
+      },
+      "wide": {
+        "x": 28,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 83,
+    "symbol": "Bi",
+    "names": {
+      "en": "Bismuth",
+      "de": "Bismut"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Bismut wurde lange Zeit als schwerstes stabiles Element angesehen. Hochsensitive Messungen zeigten jedoch, dass es eine Halbwertszeit von ungefähr 10^19 Jahren besitzt, weshalb seine Radioaktivität mit gewöhnlichen Methoden nicht nachweisbar ist.",
+        "Flüssiges Bismut dehnt sich wie nur wenige andere Stoffe beim Erstarren aus (Dichteanomalie).",
+        "Es wird geschätzt, dass sich über 95 % des auf der Erde vorhandenen Bismuts im Erdkern befinden.",
+        "Bismut ist ein Reinelement."
+      ],
+      "en": [
+        "Bismuth was long regarded as the heaviest stable element. However, highly sensitive measurements showed that it has a half-life of about 10^19 years, making its radioactivity undetectable by ordinary methods.",
+        "Like only a few other substances, liquid bismuth expands upon solidification (density anomaly).",
+        "It is estimated that more than 95% of the bismuth on Earth is located in the Earth's core.",
+        "Bismuth is an element with only one naturally occurring isotope."
+      ]
+    },
+    "tom_lehrer_order": 45,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 6
+      },
+      "wide": {
+        "x": 29,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 84,
+    "symbol": "Po",
+    "names": {
+      "en": "Polonium",
+      "de": "Polonium"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Polonium-210 wurde mehrfach als Gift verwendet. Es wurde benutzt, um den russischen Ex-Spion Alexander Litwinenko zu töten, der 2006 in London an einer Poloniumvergiftung starb. Polonium sendet nur schwach durchdringende Alphastrahlung aus und ist daher mit gewöhnlichen Geigerzählern schwer nachweisbar. Nach Aufnahme in den Körper ist es jedoch extrem gefährlich.",
+        "Polonium und Radium wurden von Marie und Pierre Curie entdeckt, weil reine Uransalze weniger radioaktiv waren als Uranerz."
+      ],
+      "en": [
+        "Polonium-210 has been used several times as a poison. It was used to murder the former Russian spy Alexander Litvinenko, who died in London in 2006 from polonium poisoning. Polonium emits only weakly penetrating alpha radiation and is therefore difficult to detect with ordinary Geiger counters. Once incorporated into the body, however, it is extremely dangerous.",
+        "Polonium and radium were discovered by Marie and Pierre Curie because pure uranium salts were less radioactive than uranium ore."
+      ]
+    },
+    "tom_lehrer_order": 73,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 6
+      },
+      "wide": {
+        "x": 30,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 85,
+    "symbol": "At",
+    "names": {
+      "en": "Astatine",
+      "de": "Astat"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Astat gilt als das seltenste natürlich vorkommende Element der Erde und muss bei Bedarf künstlich erzeugt werden.",
+        "At-219 ist mit einer Halbwertszeit von 56 Sekunden das langlebigste natürlich vorkommende Isotop des Astats. Das langlebigste künstlich erzeugte Isotop ist At-210 mit einer Halbwertszeit von 8,1 Stunden.",
+        "Die Existenz von At2-Molekülen konnte bislang nicht experimentell nachgewiesen werden, obwohl solche zweiatomigen Moleküle bei allen leichteren Halogenen üblich sind."
+      ],
+      "en": [
+        "Astatine is considered the rarest naturally occurring element on Earth and usually has to be produced artificially when needed.",
+        "At-219, with a half-life of 56 seconds, is the longest-lived naturally occurring isotope of astatine. The longest-lived artificial isotope is At-210 with a half-life of about 8.3 hours.",
+        "The existence of At2 molecules has not yet been experimentally confirmed, although such diatomic molecules are common for all lighter halogens."
+      ]
+    },
+    "tom_lehrer_order": 23,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 6
+      },
+      "wide": {
+        "x": 31,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 86,
+    "symbol": "Rn",
+    "names": {
+      "en": "Radon",
+      "de": "Radon"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 6,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Von Radon könnte eine reichhaltigere Chemie existieren als von Xenon, doch seine Radioaktivität erschwert die Untersuchung und Stabilität seiner Verbindungen erheblich.",
+        "Radonmessungen werden als möglicher Hinweis auf Erdbeben untersucht, da durch Bewegungen in der Erdkruste Radon freigesetzt werden kann.",
+        "Radon und Radium leiten sich beide vom lateinischen Wort für „Strahl“ beziehungsweise „Strahlung“ ab und besitzen daher ähnlich gebildete Namen.",
+        "Unverdünntes Radon leuchtet aufgrund seiner Radioaktivität schwach im Dunkeln."
+      ],
+      "en": [
+        "Radon could potentially exhibit a richer chemistry than xenon, but its radioactivity makes the investigation and stability of its compounds extremely difficult.",
+        "Radon measurements are being investigated as a possible indicator of earthquakes because radon can be released by movements in the Earth's crust.",
+        "Radon and radium both derive their names from the Latin word for 'ray' or 'radiation' and therefore have related names differing mainly in their endings.",
+        "Undiluted radon glows faintly in the dark because of its radioactivity."
+      ]
+    },
+    "tom_lehrer_order": 92,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 6
+      },
+      "wide": {
+        "x": 32,
+        "y": 6
+      }
+    }
+  },
+  {
+    "number": 87,
+    "symbol": "Fr",
+    "names": {
+      "en": "Francium",
+      "de": "Francium"
+    },
+    "group": "1",
+    "block": "s",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Francium besitzt einige der kurzlebigsten Isotope aller Elemente bis zur Ordnungszahl 102. Selbst das langlebigste Francium-Isotop Fr-223 besitzt eine Halbwertszeit von nur 21,8 Minuten.",
+        "Francium wurde 1939 von Marguerite Perey, einer ehemaligen Assistentin von Marie Curie, entdeckt.",
+        "Bevor es seinen endgültigen Namen erhielt, wurde Element 87 unter vorgeschlagenen Namen wie Eka-Caesium, Russium, Virginium und Moldavium geführt.",
+        "Noch nie hat jemand makroskopische Mengen Francium gesehen, da es schwer herzustellen ist und zu schnell zerfällt.",
+        "Selbst wenn man Francium in wägbaren Mengen herstellen könnte, wäre es wahrscheinlich nicht handhabbar. Ein Gramm Francium-223 würde etwa 1,25 Megawatt Wärmeleistung entwickeln und vermutlich sofort verdampfen.",
+        "Da bereits Gallium nach Gallien, also Frankreich, benannt wurde, ist Frankreich das einzige Land, nach dem zwei Elemente benannt wurden."
+      ],
+      "en": [
+        "Francium has some of the shortest-lived isotopes of all elements up to atomic number 102. Even the longest-lived francium isotope, Fr-223, has a half-life of only 21.8 minutes.",
+        "Francium was discovered in 1939 by Marguerite Perey, a former assistant of Marie Curie.",
+        "Before receiving its final name, element 87 was referred to by proposed names such as eka-caesium, russium, virginium, and moldavium.",
+        "No one has ever seen macroscopic amounts of francium, because it is difficult to produce and decays too quickly.",
+        "Even if francium could be produced in weighable quantities, it would probably be impossible to handle safely. One gram of francium-223 would produce about 1.25 megawatts of heat and would likely vaporize immediately.",
+        "Since gallium had already been named after Gaul, that is, France, France is the only country after which two elements were named."
+      ]
+    },
+    "tom_lehrer_order": 55,
+    "positions": {
+      "standard": {
+        "x": 1,
+        "y": 7
+      },
+      "wide": {
+        "x": 1,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 88,
+    "symbol": "Ra",
+    "names": {
+      "en": "Radium",
+      "de": "Radium"
+    },
+    "group": "2",
+    "block": "s",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Im 20. Jahrhundert bemalten Frauen Zifferblätter von Uhren mit radiumhaltiger Leuchtfarbe. Sie leckten die Pinsel an, um sie zu spitzen, nahmen dabei radioaktive Substanzen auf und starben später häufig an Knochenkrebs. Die Arbeiterinnen wurden als „Radium Girls“ bekannt.",
+        "Die als „Radium Girls“ bekannt gewordenen Frauen, die Zifferblätter mit radiumhaltiger Leuchtfarbe bemalten, verwendeten die Farbe teilweise auch auf Fingernägeln und Lippen. Zeitzeugen berichteten, dass sie im Dunkeln leuchteten.",
+        "US-Präsident Warren G. Harding schenkte Marie Curie 1 g Radium zur Unterstützung ihrer Forschung. Die Spende wurde von amerikanischen Frauen finanziert."
+      ],
+      "en": [
+        "In the 20th century, women painted watch dials with radium-containing luminous paint. They pointed the brushes with their lips, thereby ingesting radioactive substances, and many later died from bone cancer. The workers became known as the 'Radium Girls'.",
+        "The women who became known as the 'Radium Girls' sometimes also applied the radium-containing luminous paint to their fingernails and lips. Contemporary reports claimed that they glowed in the dark.",
+        "US President Warren G. Harding presented Marie Curie with 1 g of radium to support her research. The donation was financed by American women."
+      ]
+    },
+    "tom_lehrer_order": 24,
+    "positions": {
+      "standard": {
+        "x": 2,
+        "y": 7
+      },
+      "wide": {
+        "x": 2,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 89,
+    "symbol": "Ac",
+    "names": {
+      "en": "Actinium",
+      "de": "Actinium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Aufgrund seiner starken Radioaktivität kann Actinium im Dunkeln schwach bläulich leuchten.",
+        "Der Name Actinium leitet sich wegen seiner Radioaktivität vom griechischen Wort ἀκτίς (aktís, „Strahl“) ab. Damit ist es neben Radium und Radon das dritte Element, dessen Name auf diese Eigenschaft Bezug nimmt – allerdings stammt Actinium aus dem Griechischen und nicht aus dem Lateinischen."
+      ],
+      "en": [
+        "Because of its strong radioactivity, actinium can glow faintly blue in the dark.",
+        "The name actinium derives from the Greek word ἀκτίς (aktís, 'ray') because of its radioactivity. This makes it, alongside radium and radon, the third element named after this property — although in the case of actinium the origin is Greek rather than Latin."
+      ]
+    },
+    "tom_lehrer_order": 35,
+    "positions": {
+      "standard": {
+        "x": 3,
+        "y": 10
+      },
+      "wide": {
+        "x": 3,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 90,
+    "symbol": "Th",
+    "names": {
+      "en": "Thorium",
+      "de": "Thorium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Neben Vanadium ist Thorium das zweite Element, das nach einer nordischen Gottheit benannt wurde.",
+        "Thorium ist ein Reinelement.",
+        "Thorium ist das häufigste natürlich vorkommende radioaktive Element der Erdkruste."
+      ],
+      "en": [
+        "Alongside vanadium, thorium is the second element named after a Norse deity.",
+        "Thorium is an element with only one naturally occurring isotope.",
+        "Thorium is the most abundant naturally occurring radioactive element in the Earth's crust."
+      ]
+    },
+    "tom_lehrer_order": 30,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 10
+      },
+      "wide": {
+        "x": 4,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 91,
+    "symbol": "Pa",
+    "names": {
+      "en": "Protactinium",
+      "de": "Protactinium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Protactinium besitzt praktisch keine Anwendungen, da es schwer herzustellen, stark radioaktiv und radiotoxisch ist.",
+        "Bei Protactinium wurde erstmals Kernisomerie beobachtet.",
+        "Protactinium ist das einzige Element, dessen Name den Namen eines anderen Elements enthält, nämlich Actinium."
+      ],
+      "en": [
+        "Protactinium has virtually no practical applications because it is difficult to produce, highly radioactive, and radiotoxic.",
+        "Nuclear isomerism was first observed in protactinium.",
+        "Protactinium is the only element whose name contains the name of another element, namely actinium."
+      ]
+    },
+    "tom_lehrer_order": 26,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 10
+      },
+      "wide": {
+        "x": 5,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 92,
+    "symbol": "U",
+    "names": {
+      "en": "Uranium",
+      "de": "Uran"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Uranglas leuchtet grün, wenn es mit UV-Licht bestrahlt wird. Es ist bei Sammlern sehr beliebt.",
+        "Wie Gold kommt auch Uran im Meerwasser vor, allerdings in einer Konzentration von nur etwa 3,3 µg/L. Obwohl die Konzentration gering ist, übertrifft die Gesamtmenge an Uran im Meerwasser alle bekannten Uranlagerstätten zusammen genommen.",
+        "In Gabun gibt es Uranlagerstätten, die früher natürliche Kernreaktoren waren.",
+        "Heute liegt der Anteil von U-235 bei 0,72 %, vor 2 Milliarden Jahren waren es noch etwa 3,65 %.",
+        "Uran ist das schwerste Element, das in nennenswerten Mengen auf der Erde vorkommt."
+      ],
+      "en": [
+        "Uranium glass glows green under ultraviolet light and is very popular among collectors.",
+        "Like gold, uranium is also found in seawater, at a concentration of about 3.3 µg/L. Although the concentration is low, the total amount of uranium dissolved in the oceans exceeds all known uranium deposits combined.",
+        "In Gabon there are uranium deposits that once functioned as natural nuclear reactors.",
+        "Today the abundance of U-235 is 0.72 %, whereas 2 billion years ago it was still about 3.65 %.",
+        "Uranium is the heaviest element that occurs on Earth in significant quantities."
+      ]
+    },
+    "tom_lehrer_order": 16,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 10
+      },
+      "wide": {
+        "x": 6,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 93,
+    "symbol": "Np",
+    "names": {
+      "en": "Neptunium",
+      "de": "Neptunium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Die natürliche Neptuniumreihe ist heute praktisch ausgestorben und endet letztlich bei dem langlebigen Isotop Bismut-209. In etwa 10^19 Jahren werden die Uran- und Thoriumzerfallsreihen praktisch vollständig verschwunden sein, während noch ein erheblicher Teil des heutigen Bismuts existieren wird. Bismut wäre dann faktisch das schwerste natürlich vorkommende Element.",
+        "Neptunium besitzt eine der höchsten Dichten aller Elemente. Neben Rhenium, Osmium, Iridium und Platin gehört es zu den wenigen Elementen mit einer Dichte von mehr als 20 g/cm3."
+      ],
+      "en": [
+        "The natural neptunium decay series is now practically extinct and ultimately ends in the long-lived isotope bismuth-209. In about 10^19 years, the uranium and thorium decay series will have almost completely disappeared, while a substantial fraction of today's bismuth will still exist. Bismuth would then effectively be the heaviest naturally occurring element.",
+        "Neptunium has one of the highest densities of all elements. Alongside rhenium, osmium, iridium, and platinum, it is one of the few elements with a density greater than 20 g/cm3."
+      ]
+    },
+    "tom_lehrer_order": 11,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 10
+      },
+      "wide": {
+        "x": 7,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 94,
+    "symbol": "Pu",
+    "names": {
+      "en": "Plutonium",
+      "de": "Plutonium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": false,
+    "stable": false,
+    "mononuclidic": true,
+    "funfacts": {
+      "de": [
+        "Früher wurden die Transurane praktisch mit synthetischen Elementen gleichgesetzt. Nachdem jedoch natürliche Spuren von Plutonium nachgewiesen wurden, ist diese Gleichsetzung inkorrekt.",
+        "Plutonium-239 ist das wichtigste spaltbare Isotop und wird in Kernwaffen und Kernreaktoren verwendet.",
+        "Plutonium-238 gilt als das beste Material für Radioisotopenbatterien, die in Raumsonden eingesetzt werden. Damit lässt sich ein jahrzehntelanger Betrieb von Raumsonden wie Voyager 1 und 2 ermöglichen, die sich mittlerweile weit außerhalb des Sonnensystems befinden.",
+        "Obwohl Plutonium-238 der Goldstandard für Radioisotopenbatterien ist, wird dabei nicht die Strahlung direkt genutzt, sondern allein die entstehende Wärme.",
+        "Plutonium-239 gehört zu den mengenmäßig wichtigsten künstlich hergestellten Isotopen. Weltweit entstehen davon jährlich zig Tonnen.",
+        "Es gibt weit mehr künstlich erzeugtes Plutonium als natürlich vorkommendes Plutonium-244.",
+        "Plutonium ist ein Reinelement."
+      ],
+      "en": [
+        "Transuranium elements were once practically synonymous with synthetic elements. However, after natural traces of plutonium were discovered, this equivalence became incorrect.",
+        "Plutonium-239 is the most important fissile isotope and is used in nuclear weapons and nuclear reactors.",
+        "Plutonium-238 is considered the best material for radioisotope batteries used in space probes. It enables spacecraft such as Voyager 1 and 2 to operate for decades far beyond the Solar System.",
+        "Although plutonium-238 is the gold standard for radioisotope batteries, the radiation itself is not used directly; only the generated heat is utilized.",
+        "Plutonium-239 is one of the most important artificial isotopes in terms of quantity. Tens of tons of it are produced worldwide every year.",
+        "There is far more artificially produced plutonium than naturally occurring plutonium-244.",
+        "Plutonium is an element with only one naturally occurring isotope."
+      ]
+    },
+    "tom_lehrer_order": 69,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 10
+      },
+      "wide": {
+        "x": 8,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 95,
+    "symbol": "Am",
+    "names": {
+      "en": "Americium",
+      "de": "Americium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Americium ist das leichteste synthetische Element.",
+        "Americium wird in einigen Rauchmeldern verwendet. Damit ist es das einzige synthetische Element mit breiter Verwendung in Haushalten.",
+        "Es ist neben Europium eines von zwei Elementen, die nach einem Kontinent benannt wurden.",
+        "Americium-241 wird als Energiequelle für Radioisotopenbatterien vorgeschlagen, die in Raumsonden eingesetzt werden. Es ist weniger effizient als Plutonium-238, aber leichter verfügbar und kostengünstiger."
+      ],
+      "en": [
+        "Americium is the lightest synthetic element.",
+        "Americium is used in some smoke detectors, making it the only synthetic element with widespread use in households.",
+        "Alongside europium, it is one of two elements named after a continent.",
+        "Americium-241 has been proposed as an energy source for radioisotope batteries used in space probes. It is less efficient than plutonium-238, but more readily available and less expensive."
+      ]
+    },
+    "tom_lehrer_order": 14,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 10
+      },
+      "wide": {
+        "x": 9,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 96,
+    "symbol": "Cm",
+    "names": {
+      "en": "Curium",
+      "de": "Curium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Curium ist das schwerste Element mit einem Isotop, dessen Halbwertszeit über einer Million Jahre beträgt.",
+        "Curium wurde nach Marie und Pierre Curie benannt, die für ihre Forschung zur Radioaktivität bekannt waren. Es ist das einzige Element, das nach zwei Personen benannt wurde."
+      ],
+      "en": [
+        "Curium is the heaviest element with an isotope whose half-life exceeds one million years.",
+        "Curium was named after Marie and Pierre Curie, who were famous for their research on radioactivity. It is the only element named after two people."
+      ]
+    },
+    "tom_lehrer_order": 81,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 10
+      },
+      "wide": {
+        "x": 10,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 97,
+    "symbol": "Bk",
+    "names": {
+      "en": "Berkelium",
+      "de": "Berkelium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Berkelium ist das schwerste Element mit einem Isotop, dessen Halbwertszeit über 1000 Jahren liegt."
+      ],
+      "en": [
+        "Berkelium is the heaviest element with an isotope whose half-life exceeds 1000 years."
+      ]
+    },
+    "tom_lehrer_order": 85,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 10
+      },
+      "wide": {
+        "x": 11,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 98,
+    "symbol": "Cf",
+    "names": {
+      "en": "Californium",
+      "de": "Californium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Californium gehört zu den teuersten Stoffen der Welt. Ein Gramm Californium-252 kostet mehrere Millionen Dollar.",
+        "Californium ist das schwerste Element, das jemals in makroskopischen Mengen hergestellt wurde."
+      ],
+      "en": [
+        "Californium is among the most expensive substances in the world. One gram of californium-252 costs several million dollars.",
+        "Californium is the heaviest element ever produced in macroscopic quantities."
+      ]
+    },
+    "tom_lehrer_order": 83,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 10
+      },
+      "wide": {
+        "x": 12,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 99,
+    "symbol": "Es",
+    "names": {
+      "en": "Einsteinium",
+      "de": "Einsteinium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Einsteinium ist das schwerste Element mit einem Isotop, dessen Halbwertszeit über einem Jahr liegt.",
+        "Einsteinium wurde nach dem Test der ersten amerikanischen Wasserstoffbombe „Ivy Mike“ am 1. November 1952 auf dem Eniwetok-Atoll entdeckt. Erste Proben erhielt man auf Filterpapieren, die beim Durchfliegen der Explosionswolke mitgeführt wurden. Größere Mengen isolierte man später aus Korallen."
+      ],
+      "en": [
+        "Einsteinium is the heaviest element with an isotope whose half-life exceeds one year.",
+        "Einsteinium was discovered after the test of the first American hydrogen bomb, 'Ivy Mike', on November 1, 1952, at Enewetak Atoll. The first samples were collected on filter papers carried through the explosion cloud by aircraft. Larger amounts were later isolated from coral."
+      ]
+    },
+    "tom_lehrer_order": 87,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 10
+      },
+      "wide": {
+        "x": 13,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 100,
+    "symbol": "Fm",
+    "names": {
+      "en": "Fermium",
+      "de": "Fermium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Als Fermiumbarriere bezeichnet man den Umstand, dass Fermium das letzte Element ist, das man durch Neutroneneinfang herstellen kann.",
+        "Von Fermium ist kein Isotop bekannt, das durch Betazerfall zerfällt."
+      ],
+      "en": [
+        "The term 'fermium barrier' refers to the fact that fermium is the last element that can be produced by neutron capture.",
+        "No isotope of fermium is known to decay via beta decay."
+      ]
+    },
+    "tom_lehrer_order": 84,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 10
+      },
+      "wide": {
+        "x": 14,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 101,
+    "symbol": "Md",
+    "names": {
+      "en": "Mendelevium",
+      "de": "Mendelevium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Mendelejew galt als liberal und unterstützte die Bildung von Frauen. Bereits in den 1860er Jahren ließ er Frauen als Zuhörerinnen in seine Vorlesungen."
+      ],
+      "en": [
+        "Mendeleev was considered politically liberal and supported the education of women. As early as the 1860s, he allowed women to attend his lectures as listeners."
+      ]
+    },
+    "tom_lehrer_order": 86,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 10
+      },
+      "wide": {
+        "x": 15,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 102,
+    "symbol": "No",
+    "names": {
+      "en": "Nobelium",
+      "de": "Nobelium"
+    },
+    "group": "actinide",
+    "block": "f",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Nobelium ist eines von vier Elementen, die nach einer Person benannt wurden, die nicht im 20. Jahrhundert lebte."
+      ],
+      "en": [
+        "Nobelium is one of four elements named after a person who did not live in the 20th century."
+      ]
+    },
+    "tom_lehrer_order": 88,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 10
+      },
+      "wide": {
+        "x": 16,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 103,
+    "symbol": "Lr",
+    "names": {
+      "en": "Lawrencium",
+      "de": "Lawrencium"
+    },
+    "group": "actinide",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Anfangs wurde für Lawrencium das Symbol „Lw“ verwendet. 1963 änderte die IUPAC es in „Lr“."
+      ],
+      "en": [
+        "Initially, the symbol 'Lw' was used for lawrencium. In 1963, the IUPAC changed it to 'Lr'."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 10
+      },
+      "wide": {
+        "x": 17,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 104,
+    "symbol": "Rf",
+    "names": {
+      "en": "Rutherfordium",
+      "de": "Rutherfordium"
+    },
+    "group": "4",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Rutherfordium und die folgenden Elemente waren jahrelang von Kontroversen um die Namensgebung begleitet, die erst 1997 beigelegt wurden.",
+        "Die UdSSR wollte Element 104 ursprünglich Kurchatovium nennen, nach Igor Kurchatov, dem Vater der sowjetischen Atombombe. Die IUPAC entschied sich jedoch nach jahrelangem Tauziehen für Rutherfordium."
+      ],
+      "en": [
+        "Rutherfordium and the following elements were involved in naming controversies for many years, which were only settled in 1997.",
+        "The Soviet Union originally wanted to name element 104 'kurchatovium' after Igor Kurchatov, the father of the Soviet atomic bomb. After years of dispute, however, the IUPAC chose the name rutherfordium."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 4,
+        "y": 7
+      },
+      "wide": {
+        "x": 18,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 105,
+    "symbol": "Db",
+    "names": {
+      "en": "Dubnium",
+      "de": "Dubnium"
+    },
+    "group": "5",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Dubnium wurde im Westen früher Hahnium genannt. Nachdem die Prioritätsfrage nach jahrzehntelangem Streit geklärt worden war, setzte sich schließlich der Name Dubnium durch, benannt nach der sowjetischen Forschungseinrichtung für Schwerionenforschung in Dubna. Der Name Hahnium blieb jedoch noch einige Zeit in Gebrauch.",
+        "1994 erklärte die IUPAC, dass das Element 105 den Namen Joliotium tragen sollte, benannt nach dem Forscherehepaar Joliot-Curie. 1997 entschied sie sich endgültig für Dubnium."
+      ],
+      "en": [
+        "Dubnium was formerly called hahnium in the West. After decades of dispute over discovery priority, the name dubnium finally prevailed, named after the Soviet heavy-ion research center in Dubna. However, the name hahnium remained in use for some time.",
+        "In 1994, the IUPAC proposed that element 105 should be named joliotium after the scientific couple Joliot-Curie. In 1997, it finally decided on the name dubnium."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 5,
+        "y": 7
+      },
+      "wide": {
+        "x": 19,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 106,
+    "symbol": "Sg",
+    "names": {
+      "en": "Seaborgium",
+      "de": "Seaborgium"
+    },
+    "group": "6",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Glenn Seaborg war der erste Mensch, nach dem noch zu Lebzeiten offiziell direkt ein Element benannt wurde."
+      ],
+      "en": [
+        "Glenn Seaborg was the first person to have an element officially and directly named after him during his lifetime."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 6,
+        "y": 7
+      },
+      "wide": {
+        "x": 20,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 107,
+    "symbol": "Bh",
+    "names": {
+      "en": "Bohrium",
+      "de": "Bohrium"
+    },
+    "group": "7",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Deutsche Forscher wollten Bohrium ursprünglich Nielsbohrium nennen, nach dem dänischen Physiker Niels Bohr. Die IUPAC entschied sich jedoch für den kürzeren Namen Bohrium. Nielsbohrium wäre der einzige Elementname gewesen, der sowohl Vor- als auch Nachnamen einer Person enthält, und auch das vorgeschlagene Symbol „Ns“ galt als problematisch."
+      ],
+      "en": [
+        "German researchers originally wanted to name bohrium 'nielsbohrium' after the Danish physicist Niels Bohr. However, the IUPAC chose the shorter name bohrium. Nielsbohrium would have been the only element name containing both the first and last name of a person, and the proposed symbol 'Ns' was also considered problematic."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 7,
+        "y": 7
+      },
+      "wide": {
+        "x": 21,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 108,
+    "symbol": "Hs",
+    "names": {
+      "en": "Hassium",
+      "de": "Hassium"
+    },
+    "group": "8",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Nachdem der Name Hahnium für das heutige Dubnium aufgegeben worden war, gab es Vorschläge, Element 108 nach Otto Hahn zu benennen, einem der Entdecker der Kernspaltung. Die IUPAC entschied sich jedoch für den Namen Hassium, nach dem lateinischen Namen Hessens, Hassia. Damit erhielt Otto Hahn nie einen Elementnamen, während Lise Meitner trotz ihrer entscheidenden Beiträge zur Erklärung der Kernspaltung nie einen Nobelpreis bekam."
+      ],
+      "en": [
+        "After the name hahnium for present-day dubnium had been abandoned, there were proposals to name element 108 after Otto Hahn, one of the discoverers of nuclear fission. However, the IUPAC chose the name hassium, after Hassia, the Latin name for Hesse. As a result, Otto Hahn never received an element named after him, while Lise Meitner, despite her crucial contributions to the explanation of nuclear fission, never received a Nobel Prize."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 8,
+        "y": 7
+      },
+      "wide": {
+        "x": 22,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 109,
+    "symbol": "Mt",
+    "names": {
+      "en": "Meitnerium",
+      "de": "Meitnerium"
+    },
+    "group": "9",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Lise Meitner wurde 48-mal für den Nobelpreis nominiert, unter anderem von Max Planck, Niels Bohr, Werner Heisenberg, Max Born und Otto Hahn, erhielt ihn jedoch nie. Albert Einstein bezeichnete sie als die „deutsche Marie Curie“. Historiker und Wissenschaftler werfen dem Nobelpreiskomitee vor, sie als Frau und Jüdin diskriminiert zu haben.",
+        "Lise Meitner ist die einzige Frau, nach der ein Element allein benannt wurde, da Curium nach Marie und Pierre Curie gemeinsam benannt wurde.",
+        "Lise Meitner ist die einzige Österreicherin, nach der jemals ein Element benannt wurde."
+      ],
+      "en": [
+        "Lise Meitner was nominated for the Nobel Prize 48 times, including by Max Planck, Niels Bohr, Werner Heisenberg, Max Born, and Otto Hahn, but never received it. Albert Einstein referred to her as the 'German Marie Curie'. Historians and scientists have accused the Nobel Committee of discriminating against her as a woman and a Jew.",
+        "Lise Meitner is the only woman after whom an element was named exclusively, since curium was named jointly after Marie and Pierre Curie.",
+        "Lise Meitner is the only Austrian woman after whom an element has ever been named."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 9,
+        "y": 7
+      },
+      "wide": {
+        "x": 23,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 110,
+    "symbol": "Ds",
+    "names": {
+      "en": "Darmstadtium",
+      "de": "Darmstadtium"
+    },
+    "group": "10",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Darmstadt ist die einzige deutsche Stadt, nach der ein Element benannt wurde.",
+        "Mit Hilfe des Teilchenbeschleunigers UNILAC in Darmstadt wurden die Elemente 107 bis 112 entdeckt."
+      ],
+      "en": [
+        "Darmstadt is the only German city after which an element has been named.",
+        "Elements 107 to 112 were discovered with the help of the UNILAC particle accelerator in Darmstadt."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 10,
+        "y": 7
+      },
+      "wide": {
+        "x": 24,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 111,
+    "symbol": "Rg",
+    "names": {
+      "en": "Roentgenium",
+      "de": "Roentgenium"
+    },
+    "group": "11",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Roentgenium ist das einzige Element, dessen Name die Umschreibung eines Umlauts enthält.",
+        "Die offizielle Benennung durch die IUPAC erfolgte am 1. November 2004, wurde aber – zur Erinnerung an die Entdeckung der Röntgenstrahlen am 8. November 1895 – erst am 8. November 2004 öffentlich bekannt gegeben."
+      ],
+      "en": [
+        "Roentgenium is the only element whose name contains the transliteration of an umlaut.",
+        "The official naming by the IUPAC took place on November 1, 2004, but was only announced publicly on November 8, 2004, in commemoration of the discovery of X-rays on November 8, 1895."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 11,
+        "y": 7
+      },
+      "wide": {
+        "x": 25,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 112,
+    "symbol": "Cn",
+    "names": {
+      "en": "Copernicium",
+      "de": "Copernicium"
+    },
+    "group": "12",
+    "block": "d",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Copernicium ist das einzige Element, das nach einer Person benannt wurde, die nicht im Entferntesten etwas mit Chemie zu tun hatte und zu deren Lebzeiten der Begriff Chemie nicht einmal existierte.",
+        "Nach Pressemitteilungen des Paul Scherrer Instituts und der Universität Bern ergaben Experimente, dass sich Copernicium chemisch ähnlich wie Quecksilber verhält. Diese Aussage stützt sich auf die Beobachtung von lediglich zwei Atomen des Isotops Cn-283."
+      ],
+      "en": [
+        "Copernicium is the only element named after a person who had not the slightest connection to chemistry and who lived before the term chemistry even existed.",
+        "According to press releases from the Paul Scherrer Institute and the University of Bern, experiments indicated that copernicium behaves chemically similarly to mercury. This conclusion is based on the observation of only two atoms of the isotope Cn-283."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 12,
+        "y": 7
+      },
+      "wide": {
+        "x": 26,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 113,
+    "symbol": "Nh",
+    "names": {
+      "en": "Nihonium",
+      "de": "Nihonium"
+    },
+    "group": "13",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Nihonium ist das erste Element, das offiziell in Asien benannt wurde.",
+        "Da man früher schon einmal vorgeschlagen hatte, das Element Technetium Nipponium zu nennen, war dieser Name nicht mehr verfügbar.",
+        "Der Prozess zur synthetischen Erzeugung von Nihonium besitzt eine extrem geringe Effizienz, sodass statistisch oft erst nach Monaten ein einzelnes Atom erzeugt wird."
+      ],
+      "en": [
+        "Nihonium is the first element to be officially named in Asia.",
+        "Since technetium had once been proposed to be named nipponium, that name was no longer available.",
+        "The process used to synthesize nihonium is extremely inefficient, so statistically a single atom may only be produced after months of operation."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 13,
+        "y": 7
+      },
+      "wide": {
+        "x": 27,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 114,
+    "symbol": "Fl",
+    "names": {
+      "en": "Flerovium",
+      "de": "Flerovium"
+    },
+    "group": "14",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Flerovium ist das letzte Element, von dem bekannte Isotope noch Halbwertszeiten im Sekundenbereich besitzen."
+      ],
+      "en": [
+        "Flerovium is the last element known to have isotopes with half-lives in the range of seconds."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 14,
+        "y": 7
+      },
+      "wide": {
+        "x": 28,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 115,
+    "symbol": "Mc",
+    "names": {
+      "en": "Moscovium",
+      "de": "Moscovium"
+    },
+    "group": "15",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Moscovium wurde nicht direkt nach Moskau benannt, sondern nach dem Moskauer Oblast, in dem das Forschungsinstitut Dubna liegt."
+      ],
+      "en": [
+        "Moscovium was not named directly after Moscow, but after Moscow Oblast, where the research institute in Dubna is located."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 15,
+        "y": 7
+      },
+      "wide": {
+        "x": 29,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 116,
+    "symbol": "Lv",
+    "names": {
+      "en": "Livermorium",
+      "de": "Livermorium"
+    },
+    "group": "16",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Obwohl Livermorium erstmals in Dubna erzeugt wurde, wurde es nach dem Lawrence Livermore National Laboratory in den USA benannt."
+      ],
+      "en": [
+        "Although livermorium was first produced in Dubna, it was named after the Lawrence Livermore National Laboratory in the United States."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 16,
+        "y": 7
+      },
+      "wide": {
+        "x": 30,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 117,
+    "symbol": "Ts",
+    "names": {
+      "en": "Tennessine",
+      "de": "Tenness"
+    },
+    "group": "17",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Im deutschen Sprachraum wurden voreilig Periodensysteme gedruckt, die den Namen „Tennessium“ verwendeten. Die IUPAC entschied sich jedoch dafür, die Regel beizubehalten, dass Halogene im Deutschen wie im Englischen heißen, jedoch ohne die Endung „-ine“. Daher heißt das Element heute Tenness.",
+        "Tenness wurde nach dem US-Bundesstaat Tennessee benannt, in dem das Oak Ridge National Laboratory liegt. Das Forschungszentrum spielte eine wichtige Rolle bei der Entwicklung der Atombombe und der Erforschung schwerer Elemente."
+      ],
+      "en": [
+        "Tennessine was named after the US state of Tennessee, where the Oak Ridge National Laboratory is located. The laboratory played an important role in the development of the atomic bomb and in the research of heavy elements."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 17,
+        "y": 7
+      },
+      "wide": {
+        "x": 31,
+        "y": 7
+      }
+    }
+  },
+  {
+    "number": 118,
+    "symbol": "Og",
+    "names": {
+      "en": "Oganesson",
+      "de": "Oganesson"
+    },
+    "group": "18",
+    "block": "p",
+    "period": 7,
+    "synthetic": true,
+    "stable": false,
+    "mononuclidic": false,
+    "funfacts": {
+      "de": [
+        "Yuri Oganessian war der zweite Mensch, der die Benennung eines Elements nach sich selbst noch zu Lebzeiten erlebte.",
+        "Oganesson ist das bislang zuletzt entdeckte Element. Obwohl es Versuche gab, noch schwerere Elemente herzustellen, hat bisher kein Forschungsteam einen bestätigten Erfolg gemeldet."
+      ],
+      "en": [
+        "Yuri Oganessian was the second person to witness an element being named after himself during his lifetime.",
+        "Oganesson is the most recently discovered element so far. Although there have been attempts to produce heavier elements, no research team has yet reported a confirmed success."
+      ]
+    },
+    "tom_lehrer_order": null,
+    "positions": {
+      "standard": {
+        "x": 18,
+        "y": 7
+      },
+      "wide": {
+        "x": 32,
+        "y": 7
+      }
+    }
+  }
+]
